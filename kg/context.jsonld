@@ -87,7 +87,8 @@
     "publisher": "sensein:DataSource/publisher",
     "cv": "sensein:DataSource/cv",
     "preprint-sweep": "sensein:DataSource/preprint-sweep",
-    "site-yaml-v1": "sensein:DataSource/site-yaml-v1"
+    "site-yaml-v1": "sensein:DataSource/site-yaml-v1",
+    "web-research": "sensein:DataSource/web-research"
    }
   },
   "curated_by": {
@@ -152,6 +153,7 @@
     "google_scholar": "sensein:AccountService/google_scholar",
     "x": "sensein:AccountService/x",
     "bluesky": "sensein:AccountService/bluesky",
+    "mastodon": "sensein:AccountService/mastodon",
     "website": "sensein:AccountService/website"
    }
   },
@@ -435,7 +437,8 @@
     "publisher": "sensein:DataSource/publisher",
     "cv": "sensein:DataSource/cv",
     "preprint-sweep": "sensein:DataSource/preprint-sweep",
-    "site-yaml-v1": "sensein:DataSource/site-yaml-v1"
+    "site-yaml-v1": "sensein:DataSource/site-yaml-v1",
+    "web-research": "sensein:DataSource/web-research"
    }
   },
   "key_findings": {
@@ -542,6 +545,78 @@
    "@id": "schema:mentions",
    "@type": "@id"
   },
+  "department": {
+   "@id": "sensein:department"
+  },
+  "position_type": {
+   "@id": "sensein:positionType",
+   "@type": "@vocab",
+   "@context": {
+    "employment": "sensein:PositionType/employment",
+    "postdoc": "sensein:PositionType/postdoc",
+    "graduate_study": "sensein:PositionType/graduate_study",
+    "undergraduate_study": "sensein:PositionType/undergraduate_study",
+    "visiting": "sensein:PositionType/visiting",
+    "fellowship": "sensein:PositionType/fellowship",
+    "internship": "sensein:PositionType/internship"
+   }
+  },
+  "is_current": {
+   "@id": "sensein:isCurrent"
+  },
+  "evidence": {
+   "@id": "sensein:evidence"
+  },
+  "evidence_kind": {
+   "@id": "dcterms:type",
+   "@type": "@vocab",
+   "@context": {
+    "lab_record": "sensein:EvidenceKind/lab_record",
+    "personal_site": "sensein:EvidenceKind/personal_site",
+    "institutional_page": "sensein:EvidenceKind/institutional_page",
+    "orcid": "sensein:EvidenceKind/orcid",
+    "linkedin": "sensein:EvidenceKind/linkedin",
+    "github_profile": "sensein:EvidenceKind/github_profile",
+    "google_scholar": "sensein:EvidenceKind/google_scholar",
+    "publication_affiliation": "sensein:EvidenceKind/publication_affiliation",
+    "news": "sensein:EvidenceKind/news"
+   }
+  },
+  "source_date": {
+   "@id": "dcterms:date"
+  },
+  "retrieved_on": {
+   "@id": "sensein:retrievedOn"
+  },
+  "confidence": {
+   "@id": "sensein:confidence",
+   "@type": "@vocab",
+   "@context": {
+    "high": "sensein:Confidence/high",
+    "medium": "sensein:Confidence/medium"
+   }
+  },
+  "location": {
+   "@id": "schema:location",
+   "@type": "@id"
+  },
+  "address_locality": {
+   "@id": "schema:addressLocality"
+  },
+  "address_region": {
+   "@id": "schema:addressRegion"
+  },
+  "address_country": {
+   "@id": "schema:addressCountry"
+  },
+  "maintainers": {
+   "@id": "schema:maintainer",
+   "@type": "@id"
+  },
+  "referenced_by": {
+   "@id": "dcterms:isReferencedBy",
+   "@type": "@id"
+  },
   "organizations": {
    "@id": "schema:hasPart"
   },
@@ -570,6 +645,15 @@
    "@id": "schema:hasPart"
   },
   "pages": {
+   "@id": "schema:hasPart"
+  },
+  "places": {
+   "@id": "schema:hasPart"
+  },
+  "positions": {
+   "@id": "schema:hasPart"
+  },
+  "repositories": {
    "@id": "schema:hasPart"
   }
  }
