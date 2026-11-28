@@ -287,7 +287,7 @@ export function siteData(kg: KnowledgeGraph): SiteData {
   function span(start?: string, end?: string, current?: boolean): string | undefined {
     if (start && end) return start === end ? start : `${start}–${end}`;
     if (start) return current ? `since ${start}` : start;
-    return end;
+    return end ?? (current ? "now" : undefined);
   }
   function positionText(pos: KGNode): string {
     const org = kg.ref(pos, "organization");
