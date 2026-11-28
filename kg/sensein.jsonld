@@ -584,12 +584,12 @@
    "version": "2.0.0",
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "was_generated_by": {
-    "id": "sid:build/5d705836dc5c-20261126T173804Z",
+    "id": "sid:build/7b95485f3e42-20261128T163849Z",
     "type": [
      "prov:Activity"
     ],
-    "started_at": "2026-11-26T17:38:04+00:00",
-    "commit": "5d705836dc5cc3314af8eb07f9491f441b9f4446",
+    "started_at": "2026-11-28T16:38:49+00:00",
+    "commit": "7b95485f3e42ddb47ff78d348b6a017c9d359f7a",
     "used": [
      {
       "id": "sid:source/kg/collaborations.yaml",
