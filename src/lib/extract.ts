@@ -6,7 +6,7 @@
  * Astro or Vite dependencies, so build scripts can use it too
  * (scripts/build-search-embeddings.mjs).
  */
-import { KnowledgeGraph, T, many, num, str, type KGNode } from "./kg.ts";
+import { KnowledgeGraph, T, lit, many, num, str, type KGNode } from "./kg.ts";
 
 export interface TeamMember {
   /** IRI of the person in the graph, e.g. "sid:person/satrajit-s-ghosh". */
@@ -25,6 +25,12 @@ export interface TeamMember {
   twitter?: string;
   /** Bluesky handle (e.g. user.bsky.social). */
   bluesky?: string;
+  /** Mastodon profile URL. */
+  mastodon?: string;
+  /** Where the person is now, as "role, organization" (alumni). */
+  now?: string;
+  /** Career path, most recent first: lab roles and positions elsewhere. */
+  path?: PathStep[];
   duration?: string;
   number_educ?: number;
   education1?: string;
@@ -32,6 +38,17 @@ export interface TeamMember {
   education3?: string;
   education4?: string;
   education5?: string;
+}
+
+/** One step on a person's career path. */
+export interface PathStep {
+  /** Years, e.g. "2019–2022", "since 2023" or "2021". */
+  when?: string;
+  /** "Role, Department, Organization" as plain text. */
+  text: string;
+  current?: boolean;
+  /** True for a role in this lab. */
+  lab?: boolean;
 }
 
 /** A person we've collaborated with. Person-centric: one entry per
@@ -251,6 +268,90 @@ export function siteData(kg: KnowledgeGraph): SiteData {
     return many<KGNode>(person.accounts).find((a) => a.service === service);
   }
 
+  // Positions by holder, for career paths.
+  const positionsBy = new Map<string, KGNode[]>();
+  // Only positions with at least one high-confidence source reach the page;
+  // medium-confidence ones stay in the graph for curators to confirm.
+  for (const pos of kg.ofType(T.Position)) {
+    if (!many<KGNode>(pos.evidence).some((e) => e.confidence === "high")) continue;
+    const who = str(pos.member);
+    if (!who) continue;
+    const list = positionsBy.get(who) ?? [];
+    list.push(pos);
+    positionsBy.set(who, list);
+  }
+  const NOW_RANK = ["employment", "postdoc", "fellowship", "visiting", "graduate_study", "internship", "undergraduate_study"];
+  const plain = (h: string | undefined) => (h ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const yr = (d: unknown) => str(d)?.slice(0, 4);
+  const BUILD_YEAR = new Date().getFullYear();
+  function span(start?: string, end?: string, current?: boolean): string | undefined {
+    if (start && end) return start === end ? start : `${start}–${end}`;
+    if (start) return current ? `since ${start}` : start;
+    return end ?? (current ? "now" : undefined);
+  }
+  function positionText(pos: KGNode): string {
+    const org = kg.ref(pos, "organization");
+    return [plain(str(pos.role_title)), str(pos.department), str(org?.name)].filter(Boolean).join(", ");
+  }
+  function careerPath(person: KGNode): PathStep[] {
+    const steps: (PathStep & { sort: string })[] = [];
+    for (const pos of positionsBy.get(str(person.id)!) ?? []) {
+      const current = lit(pos.is_current) === true;
+      const s0 = yr(pos.start_date);
+      const e0 = yr(pos.end_date);
+      // A position that starts after the site was built (an announced move)
+      // reads "from <year>" and sorts above the current ones.
+      const upcoming = !current && !e0 && !!s0 && Number(s0) > BUILD_YEAR;
+      steps.push({
+        text: positionText(pos),
+        when: upcoming ? `from ${s0}` : span(s0, e0, current),
+        current,
+        sort: upcoming ? "99999" : current ? "9999" : (e0 ?? s0 ?? "0000"),
+      });
+    }
+    for (const ms of kg.ofType(T.Membership)) {
+      if (ms.member !== person.id || ms.organization !== LAB) continue;
+      const current = ms.membership_status === "current";
+      const s0 = yr(ms.start_date);
+      const e0 = yr(ms.end_date);
+      steps.push({
+        text: `${labRole(ms)}, Senseable Intelligence Group, MIT`,
+        when: span(s0, e0, current),
+        current,
+        lab: true,
+        sort: current ? "9999" : (e0 ?? s0 ?? "0000"),
+      });
+    }
+    return steps
+      .sort((a, b) => b.sort.localeCompare(a.sort))
+      .map(({ sort: _s, ...rest }) => rest);
+  }
+  const ROLE_LABEL: Record<string, string> = {
+    principal_investigator: "Principal Investigator",
+    research_scientist: "Research Scientist",
+    postdoc: "Postdoctoral Associate",
+    engineer: "Engineer",
+    technical_staff: "Technical Staff",
+    administrative_staff: "Administrative Staff",
+    graduate_student: "Graduate Student",
+    undergraduate: "Undergraduate Researcher",
+    visitor: "Visitor",
+    affiliate: "Research Affiliate",
+  };
+  const ROLE_WORDS = /student|assistant|scientist|postdoc|engineer|intern|affiliate|associate|researcher|fellow|staff|visit|contractor|director|professor|technical/i;
+  /** Short role in the lab: the role title's first clause when it names a
+   *  role, otherwise the role category's label. */
+  function labRole(ms: KGNode): string {
+    const first = plain(str(ms.role_title)).split(/[,;(]| - /)[0].trim();
+    if (first && first.length <= 60 && ROLE_WORDS.test(first) && !/^(as |he |she |worked)/i.test(first)) return first;
+    return ROLE_LABEL[str(ms.role_category) ?? ""] ?? "Member";
+  }
+  function nowText(person: KGNode): string | undefined {
+    const cur = (positionsBy.get(str(person.id)!) ?? []).filter((p) => lit(p.is_current) === true);
+    cur.sort((a, b) => NOW_RANK.indexOf(str(a.position_type) ?? "") - NOW_RANK.indexOf(str(b.position_type) ?? ""));
+    return cur[0] ? positionText(cur[0]) : undefined;
+  }
+
   /** v1 roster entry for one membership. */
   function rosterEntry(kg: KnowledgeGraph, ms: KGNode): TeamMember {
     const p = kg.ref(ms, "member")!;
@@ -275,6 +376,14 @@ export function siteData(kg: KnowledgeGraph): SiteData {
     if (x) m.twitter = `@${str(x.account_name)}`;
     const bs = account(p, "bluesky");
     if (bs) m.bluesky = str(bs.account_name);
+    const md = account(p, "mastodon");
+    if (md) m.mastodon = str(md.url);
+    if (ms.membership_status === "former") {
+      const now = nowText(p);
+      if (now) m.now = now;
+    }
+    const path = careerPath(p);
+    if (path.length > 1) m.path = path;
     const period = str(ms.period_text);
     if (period) m.duration = period;
     const edu = many<KGNode>(p.education).map((e) => str(e.statement)!);

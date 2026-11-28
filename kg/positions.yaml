@@ -1,0 +1,2593 @@
+# Positions: time-bounded roles of people at organizations other than the lab (study, jobs, postdocs,
+# visits), with the evidence each was read from. With memberships.yaml they make up career paths.
+# Schema: schema/sensein.yaml. Build: python3 scripts/kg/build.py
+
+positions:
+- id: sid:position/satrajit-s-ghosh/mit-unda
+  member: sid:person/satrajit-s-ghosh
+  organization: sid:org/mit
+  department: McGovern Institute for Brain Research
+  role_title: Principal Research Scientist
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://gablab.mit.edu/team/ghosh-satrajit/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/satrajit-s-ghosh/harvard-medical-school-unda
+  member: sid:person/satrajit-s-ghosh
+  organization: sid:org/harvard-medical-school
+  department: Department of Otolaryngology-Head and Neck Surgery
+  role_title: Assistant Professor of Otolaryngology-Head and Neck Surgery
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://oto.hms.harvard.edu/people/satrajit-ghosh
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/satrajit-s-ghosh/boston-university-unda
+  member: sid:person/satrajit-s-ghosh
+  organization: sid:org/boston-university
+  role_title: Ph.D., Cognitive and Neural Systems
+  position_type: graduate_study
+  end_date: '2005'
+  evidence:
+  - url: https://gablab.mit.edu/team/ghosh-satrajit/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/satrajit-s-ghosh/national-university-of-singapore-unda
+  member: sid:person/satrajit-s-ghosh
+  organization: sid:org/national-university-of-singapore
+  role_title: B.S., Computer Science
+  position_type: undergraduate_study
+  end_date: '1997'
+  evidence:
+  - url: https://gablab.mit.edu/team/ghosh-satrajit/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Honors.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/meral-hacikamiloglu/mit-unda
+  member: sid:person/meral-hacikamiloglu
+  organization: sid:org/mit
+  department: Gabrieli Lab, McGovern Institute for Brain Research
+  role_title: Research Affiliate
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://gablab.mit.edu/team/hacikamiloglu-meral/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/meral-hacikamiloglu/reach-every-reader-unda
+  member: sid:person/meral-hacikamiloglu
+  organization: sid:org/reach-every-reader
+  role_title: Research Assistant
+  position_type: employment
+  evidence:
+  - url: https://gablab.mit.edu/team/hacikamiloglu-meral/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/meral-hacikamiloglu/vanderbilt-university-unda
+  member: sid:person/meral-hacikamiloglu
+  organization: sid:org/vanderbilt-university
+  role_title: B.S., Molecular & Cellular Biology
+  position_type: undergraduate_study
+  end_date: '2022'
+  evidence:
+  - url: https://gablab.mit.edu/team/hacikamiloglu-meral/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yibei-chen/university-of-california-santa-barbara-unda
+  member: sid:person/yibei-chen
+  organization: sid:org/university-of-california-santa-barbara
+  department: Department of Communication
+  role_title: Ph.D., Communication
+  position_type: graduate_study
+  end_date: '2023'
+  evidence:
+  - url: https://gablab.mit.edu/team/chen-yibei/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yibei-chen/fudan-university-unda
+  member: sid:person/yibei-chen
+  organization: sid:org/fudan-university
+  role_title: M.A., Communication
+  position_type: graduate_study
+  end_date: '2019'
+  evidence:
+  - url: https://gablab.mit.edu/team/chen-yibei/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yibei-chen/wuhan-university-unda
+  member: sid:person/yibei-chen
+  organization: sid:org/wuhan-university
+  role_title: B.A., Communication
+  position_type: undergraduate_study
+  end_date: '2014'
+  evidence:
+  - url: https://gablab.mit.edu/team/chen-yibei/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jordan-wilke/mit-unda
+  member: sid:person/jordan-wilke
+  organization: sid:org/mit
+  department: Saxe Lab, Department of Brain and Cognitive Sciences
+  role_title: Undergraduate Researcher
+  position_type: undergraduate_study
+  evidence:
+  - url: https://saxelab.mit.edu/lab-member/jordan-wilke/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yassine-jamaa/ecole-polytechnique-federale-de-lausanne-epfl-unda
+  member: sid:person/yassine-jamaa
+  organization: sid:org/ecole-polytechnique-federale-de-lausanne-epfl
+  department: Center for Imaging
+  position_type: employment
+  evidence:
+  - url: https://doi.org/10.1016/j.ijcard.2024.132598
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2024-09-26'
+    note: Role not stated; position read from a publication affiliation (role not stated).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/chaitanya-kapoor/university-of-california-san-diego-2025
+  member: sid:person/chaitanya-kapoor
+  organization: sid:org/uc-san-diego
+  department: Department of Cognitive Science
+  role_title: PhD student, Cognitive Science
+  position_type: graduate_study
+  start_date: 2025-09
+  is_current: true
+  evidence:
+  - url: https://ckapoor7.github.io/data/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/chaitanya-kapoor/salk-institute-for-biological-studies-2026
+  member: sid:person/chaitanya-kapoor
+  organization: sid:org/salk-institute-for-biological-studies
+  department: Computational Neurobiology Laboratory
+  role_title: Rotation student
+  position_type: graduate_study
+  start_date: 2026-01
+  is_current: true
+  evidence:
+  - url: https://ckapoor7.github.io/data/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/chaitanya-kapoor/university-of-california-san-diego-2024
+  member: sid:person/chaitanya-kapoor
+  organization: sid:org/uc-san-diego
+  department: NeuroML Group
+  role_title: Post-Baccalaureate Student
+  position_type: employment
+  start_date: 2024-08
+  end_date: 2025-08
+  evidence:
+  - url: https://ckapoor7.github.io/data/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/chaitanya-kapoor/salk-institute-for-biological-studies-2023
+  member: sid:person/chaitanya-kapoor
+  organization: sid:org/salk-institute-for-biological-studies
+  department: Talmo Lab
+  role_title: Research experience
+  position_type: internship
+  start_date: 2023-05
+  end_date: 2024-08
+  evidence:
+  - url: https://ckapoor7.github.io/data/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Talmo Lab.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/chaitanya-kapoor/mit-2022
+  member: sid:person/chaitanya-kapoor
+  organization: sid:org/mit
+  department: Synthetic Neurobiology Group
+  role_title: Research experience
+  position_type: internship
+  start_date: 2022-02
+  end_date: 2024-01
+  evidence:
+  - url: https://ckapoor7.github.io/data/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Synthetic Neurobiology Group.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/chaitanya-kapoor/birla-institute-of-technology-and-science-pilani-2020
+  member: sid:person/chaitanya-kapoor
+  organization: sid:org/birla-institute-of-technology-and-science-pilani
+  role_title: B.E., Electrical and Electronics Engineering
+  position_type: undergraduate_study
+  start_date: 2020-11
+  end_date: 2024-07
+  evidence:
+  - url: https://ckapoor7.github.io/data/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Hons..
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/ahmed-zain/mit-unda
+  member: sid:person/ahmed-zain
+  organization: sid:org/mit
+  role_title: B.S. in Computer Science and Engineering
+  position_type: undergraduate_study
+  end_date: '2026'
+  evidence:
+  - url: https://gablab.mit.edu/team/zain-ahmed/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Class year 2026.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alisha-kodibagkar/university-of-pennsylvania-unda
+  member: sid:person/alisha-kodibagkar
+  organization: sid:org/university-of-pennsylvania
+  department: School of Engineering and Applied Science
+  position_type: graduate_study
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.1001/jamanetworkopen.2024.34354
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2024-09-03'
+    note: Role not stated; position read from a publication affiliation (role not stated).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alisha-kodibagkar/johns-hopkins-university-unda
+  member: sid:person/alisha-kodibagkar
+  organization: sid:org/johns-hopkins-university
+  role_title: M.S.E., Biomedical Engineering
+  position_type: graduate_study
+  end_date: '2021'
+  evidence:
+  - url: https://gablab.mit.edu/team/kodibagkar-alisha/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alisha-kodibagkar/johns-hopkins-university-unda-2
+  member: sid:person/alisha-kodibagkar
+  organization: sid:org/johns-hopkins-university
+  role_title: B.S., Biomedical Engineering
+  position_type: undergraduate_study
+  end_date: '2021'
+  evidence:
+  - url: https://gablab.mit.edu/team/kodibagkar-alisha/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kenny-nguyen/the-ohio-state-university-wexner-medical-center-2026
+  member: sid:person/kenny-nguyen
+  organization: sid:org/the-ohio-state-university-wexner-medical-center
+  role_title: Resident, Internal Medicine
+  position_type: employment
+  start_date: '2026'
+  is_current: true
+  evidence:
+  - url: https://www.uvm.edu/d10-files/documents/2026-05/Commencement-Program-2026.pdf
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: 2026-05
+    note: Match listed as 'Internal Medicine, Ohio State University Medical Center'.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kenny-nguyen/university-of-vermont-unda
+  member: sid:person/kenny-nguyen
+  organization: sid:org/university-of-vermont
+  department: Larner College of Medicine
+  role_title: Doctor of Medicine
+  position_type: graduate_study
+  end_date: '2026'
+  evidence:
+  - url: https://www.uvm.edu/d10-files/documents/2026-05/Commencement-Program-2026.pdf
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: 2026-05
+    note: MD.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/dhritiman-das/technical-university-of-munich-unda
+  member: sid:person/dhritiman-das
+  organization: sid:org/technical-university-of-munich
+  role_title: Ph.D., Computer Science
+  position_type: graduate_study
+  end_date: '2020'
+  evidence:
+  - url: https://gablab.mit.edu/team/das-dhritiman/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/dhritiman-das/arizona-state-university-unda
+  member: sid:person/dhritiman-das
+  organization: sid:org/arizona-state-university
+  role_title: M.S., Biomedical Engineering
+  position_type: graduate_study
+  end_date: '2015'
+  evidence:
+  - url: https://gablab.mit.edu/team/das-dhritiman/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/dhritiman-das/manipal-university-unda
+  member: sid:person/dhritiman-das
+  organization: sid:org/manipal-university
+  role_title: B.E., Biomedical Engineering
+  position_type: undergraduate_study
+  end_date: '2011'
+  evidence:
+  - url: https://gablab.mit.edu/team/das-dhritiman/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/sanu-ann-abraham/flexxbotics-inc-unda
+  member: sid:person/sanu-ann-abraham
+  organization: sid:org/flexxbotics-inc
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.2196/63343
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2025-07-11'
+    note: Role not stated; position read from a publication affiliation (role not stated).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/sanu-ann-abraham/indian-institute-of-technology-kharagpur-unda
+  member: sid:person/sanu-ann-abraham
+  organization: sid:org/indian-institute-of-technology-kharagpur
+  role_title: M.S., Electronics and Electrical Communication Engineering
+  position_type: graduate_study
+  end_date: '2014'
+  evidence:
+  - url: https://gablab.mit.edu/team/abraham-sanu-ann/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Computer Vision and Embedded Systems.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aishah-ismail/universiti-teknologi-petronas-unda
+  member: sid:person/aishah-ismail
+  organization: sid:org/universiti-teknologi-petronas
+  department: Centre for Intelligent Signal and Imaging Research
+  role_title: PhD student
+  position_type: graduate_study
+  evidence:
+  - url: >-
+      https://www.merdekaaward.my/news-publication/merdeka-award-grant-padlet-articles/spot-a-stroke-just-by-looking-at-the-eye
+    evidence_kind: news
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2025-08-29'
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/wazeer-zulfikar/mit-unda
+  member: sid:person/wazeer-zulfikar
+  organization: sid:org/mit
+  department: MIT Media Lab, Fluid Interfaces group
+  role_title: PhD student
+  position_type: graduate_study
+  is_current: true
+  evidence:
+  - url: https://www.media.mit.edu/people/wazeer/overview/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/wazeer-zulfikar/google-deepmind-unda
+  member: sid:person/wazeer-zulfikar
+  organization: sid:org/google-deepmind
+  role_title: Machine learning and design work during PhD
+  position_type: internship
+  evidence:
+  - url: https://www.media.mit.edu/people/wazeer/overview/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Title not stated.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/wazeer-zulfikar/samsung-unda
+  member: sid:person/wazeer-zulfikar
+  organization: sid:org/samsung
+  role_title: Machine learning and design work during PhD
+  position_type: internship
+  evidence:
+  - url: https://www.media.mit.edu/people/wazeer/overview/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Title not stated.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/wazeer-zulfikar/birla-institute-of-technology-and-science-pilani-unda
+  member: sid:person/wazeer-zulfikar
+  organization: sid:org/birla-institute-of-technology-and-science-pilani
+  role_title: Degree
+  position_type: undergraduate_study
+  evidence:
+  - url: https://www.media.mit.edu/people/wazeer/overview/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Not specified.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yoel-sanchez-araujo/princeton-university-unda
+  member: sid:person/yoel-sanchez-araujo
+  organization: sid:org/princeton-university
+  department: Princeton Neuroscience Institute
+  role_title: Ph.D. student
+  position_type: graduate_study
+  is_current: true
+  evidence:
+  - url: https://simonsfoundation.org/people/yoel-sanchez-araujo
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Advised by Jonathan Pillow and Nathaniel Daw.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/olga-vieira/mit-unda
+  member: sid:person/olga-vieira
+  organization: sid:org/mit
+  department: McGovern Institute for Brain Research
+  role_title: Administrative Assistant II, Assistant to John Gabrieli
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://imes.mit.edu/node/843
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nima-dehghani/mit-unda
+  member: sid:person/nima-dehghani
+  organization: sid:org/mit
+  department: McGovern Institute for Brain Research
+  role_title: ''
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://pubmed.ncbi.nlm.nih.gov/42339492/
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2026-06-09'
+    note: Author affiliation.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nima-dehghani/allen-discovery-center-at-tufts-university-unda
+  member: sid:person/nima-dehghani
+  organization: sid:org/allen-discovery-center-at-tufts-university
+  role_title: Research Scientist
+  position_type: employment
+  evidence:
+  - url: https://cbmm.mit.edu/about/people/dehghani
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nima-dehghani/mit-unda-2
+  member: sid:person/nima-dehghani
+  organization: sid:org/mit
+  department: Department of Physics
+  role_title: Computational & Theoretical Neuroscientist
+  position_type: employment
+  evidence:
+  - url: https://cbmm.mit.edu/about/people/dehghani
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: >-
+    sid:position/nima-dehghani/wyss-institute-for-biologically-inspired-engineering-harvard-university-unda
+  member: sid:person/nima-dehghani
+  organization: sid:org/wyss-institute-for-biologically-inspired-engineering-harvard-university
+  role_title: Independent institute technology fellow
+  position_type: fellowship
+  evidence:
+  - url: https://neurovium.github.io/scientific-path/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nima-dehghani/new-england-complex-systems-institute-unda
+  member: sid:person/nima-dehghani
+  organization: sid:org/new-england-complex-systems-institute
+  role_title: Independent institute technology fellow
+  position_type: fellowship
+  evidence:
+  - url: https://neurovium.github.io/scientific-path/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nima-dehghani/sorbonne-universite-unic-cnrs-unda
+  member: sid:person/nima-dehghani
+  organization: sid:org/sorbonne-universite-unic-cnrs
+  department: Unité de Neurosciences Information et Complexité
+  role_title: PhD
+  position_type: graduate_study
+  evidence:
+  - url: https://neurovium.github.io/scientific-path/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Computational neuroscience, complex systems.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/mit-unda
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/mit
+  department: McGovern Institute for Brain Research
+  role_title: Visiting Scientist
+  position_type: visiting
+  is_current: true
+  evidence:
+  - url: https://gablab.mit.edu/?p=6346
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/korea-university-unda
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/korea-university
+  department: Department of Brain and Cognitive Engineering
+  role_title: Full Professor
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://gablab.mit.edu/?p=6346
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/korea-university-2015
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/korea-university
+  department: Department of Brain and Cognitive Engineering
+  role_title: Associate Professor
+  position_type: employment
+  start_date: 2015-09
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/nimh-2016
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/nimh
+  department: Section on Functional Imaging Methods, Laboratory of Brain and Cognition
+  role_title: Visiting Faculty
+  position_type: visiting
+  start_date: 2016-09
+  end_date: 2017-08
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/korea-university-2009
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/korea-university
+  department: Department of Brain and Cognitive Engineering
+  role_title: Assistant Professor
+  position_type: employment
+  start_date: 2009-09
+  end_date: 2015-08
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/brigham-and-women-s-hospital-harvard-medical-school-2008
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/brigham-and-women-s-hospital-harvard-medical-school
+  department: Department of Radiology
+  role_title: Research Associate; Instructor
+  position_type: employment
+  start_date: 2008-06
+  end_date: 2009-08
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/brigham-and-women-s-hospital-harvard-medical-school-2005
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/brigham-and-women-s-hospital-harvard-medical-school
+  department: Department of Radiology
+  role_title: Research Fellow
+  position_type: postdoc
+  start_date: 2005-10
+  end_date: 2008-05
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/korea-advanced-institute-of-science-and-technology-kaist-2005
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/korea-advanced-institute-of-science-and-technology-kaist
+  role_title: Postdoctoral Researcher
+  position_type: postdoc
+  start_date: 2005-03
+  end_date: 2006-06
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/korea-advanced-institute-of-science-and-technology-kaist-2000
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/korea-advanced-institute-of-science-and-technology-kaist
+  department: Electrical Engineering and Computer Science
+  role_title: Ph.D. student
+  position_type: graduate_study
+  start_date: 2000-03
+  end_date: 2005-02
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Ph.D. EECS.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/korea-advanced-institute-of-science-and-technology-kaist-1998
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/korea-advanced-institute-of-science-and-technology-kaist
+  department: Electrical Engineering and Computer Science
+  role_title: M.S. student
+  position_type: graduate_study
+  start_date: 1998-03
+  end_date: 2000-02
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/university-of-california-san-diego-2000
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/uc-san-diego
+  department: Institute for Neural Computation
+  role_title: Visiting Scholar
+  position_type: visiting
+  start_date: 2000-04
+  end_date: 2000-08
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jong-hwan-lee/yonsei-university-1994
+  member: sid:person/jong-hwan-lee
+  organization: sid:org/yonsei-university
+  department: Electronics Engineering
+  role_title: B.S. student
+  position_type: undergraduate_study
+  start_date: 1994-03
+  end_date: 1998-02
+  evidence:
+  - url: https://faculty.korea.ac.kr/kufaculty/jhlee/sub.do
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/suliman-sharif/university-of-maryland-baltimore-unda
+  member: sid:person/suliman-sharif
+  organization: sid:org/university-of-maryland-baltimore
+  department: Department of Pharmaceutical Sciences, School of Pharmacy
+  role_title: ''
+  position_type: graduate_study
+  evidence:
+  - url: https://pubmed.ncbi.nlm.nih.gov/40377454/
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2025-05-30'
+    note: Author affiliation; Ph.D. Pharmaceutical Sciences.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jeff-mentch/harvard-university-2019
+  member: sid:person/jeff-mentch
+  organization: sid:org/harvard-university
+  department: Speech and Hearing Bioscience and Technology PhD Program
+  role_title: PhD student
+  position_type: graduate_study
+  start_date: 2019-09
+  end_date: 2026-02
+  evidence:
+  - url: https://jeffmentch.com/assets/jmentch_resume.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jeff-mentch/mit-2017
+  member: sid:person/jeff-mentch
+  organization: sid:org/mit
+  department: Kanwisher Lab / Robertson Lab
+  role_title: Lab Manager
+  position_type: employment
+  start_date: 2017-09
+  end_date: 2019-07
+  evidence:
+  - url: https://jeffmentch.com/assets/jmentch_resume.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jeff-mentch/dartmouth-college-2015
+  member: sid:person/jeff-mentch
+  organization: sid:org/dartmouth-college
+  department: Bregman Media Labs
+  role_title: Graduate Researcher
+  position_type: graduate_study
+  start_date: 2015-09
+  end_date: 2017-06
+  evidence:
+  - url: https://jeffmentch.com/assets/jmentch_resume.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: MA, Digital Musics.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jeff-mentch/abington-neurological-associates-2014
+  member: sid:person/jeff-mentch
+  organization: sid:org/abington-neurological-associates
+  role_title: Clinical Research Coordinator
+  position_type: employment
+  start_date: 2014-09
+  end_date: 2015-08
+  evidence:
+  - url: https://jeffmentch.com/assets/jmentch_resume.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jeff-mentch/the-pennsylvania-state-university-unda
+  member: sid:person/jeff-mentch
+  organization: sid:org/the-pennsylvania-state-university
+  role_title: BS, Biology
+  position_type: undergraduate_study
+  end_date: 2014-05
+  evidence:
+  - url: https://jeffmentch.com/assets/jmentch_resume.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/veronika-moroz/mit-unda
+  member: sid:person/veronika-moroz
+  organization: sid:org/mit
+  department: Mathematics
+  role_title: Undergraduate, Class of 2028
+  position_type: undergraduate_study
+  is_current: true
+  evidence:
+  - url: https://www.technologyreview.com/author/veronika-moroz-28/
+    evidence_kind: news
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Majoring in math, minoring in writing.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/child-mind-institute-unda
+  member: sid:person/daniel-m-low
+  organization: sid:org/child-mind-institute
+  department: AI, Risk, and Contemplative Science Lab
+  role_title: Research Scientist
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/child-mind-institute-unda-2
+  member: sid:person/daniel-m-low
+  organization: sid:org/child-mind-institute
+  department: DAIR Center
+  role_title: ''
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://pubmed.ncbi.nlm.nih.gov/43097719/
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2026-11-26'
+    note: Author affiliation.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/harvard-university-unda
+  member: sid:person/daniel-m-low
+  organization: sid:org/harvard-university
+  department: Department of Psychology
+  role_title: Visiting Scholar
+  position_type: visiting
+  is_current: true
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/harvard-t-h-chan-school-of-public-health-harvard-university-2023
+  member: sid:person/daniel-m-low
+  organization: sid:org/harvard-t-h-chan-school-of-public-health-harvard-university
+  department: CAUSALab, Department of Epidemiology
+  role_title: NIMH T32 Postdoctoral Fellow
+  position_type: postdoc
+  start_date: '2023'
+  end_date: '2024'
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/harvard-university-unda-2
+  member: sid:person/daniel-m-low
+  organization: sid:org/harvard-university
+  department: Speech and Hearing Bioscience and Technology
+  role_title: PhD
+  position_type: graduate_study
+  end_date: '2024'
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/university-of-groningen-unda
+  member: sid:person/daniel-m-low
+  organization: sid:org/university-of-groningen
+  department: Language and Communication Technologies
+  role_title: MA
+  position_type: graduate_study
+  end_date: '2018'
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/university-of-trento-unda
+  member: sid:person/daniel-m-low
+  organization: sid:org/university-of-trento
+  department: Cognitive Science
+  role_title: MSc
+  position_type: graduate_study
+  end_date: '2018'
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/daniel-m-low/university-of-buenos-aires-unda
+  member: sid:person/daniel-m-low
+  organization: sid:org/university-of-buenos-aires
+  department: Psycholinguistics & Neurolinguistics
+  role_title: BA
+  position_type: undergraduate_study
+  end_date: '2015'
+  evidence:
+  - url: https://danielmlow.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/agathe-tournant/eth-zurich-unda
+  member: sid:person/agathe-tournant
+  organization: sid:org/eth-zurich
+  role_title: M.S. student, Biomedical Engineering
+  position_type: graduate_study
+  evidence:
+  - url: https://gablab.mit.edu/team/tournant-agathe-lisa-marie/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/agathe-tournant/ecole-polytechnique-federale-de-lausanne-epfl-unda
+  member: sid:person/agathe-tournant
+  organization: sid:org/ecole-polytechnique-federale-de-lausanne-epfl
+  role_title: B.S. in Physics
+  position_type: undergraduate_study
+  end_date: '2021'
+  evidence:
+  - url: https://gablab.mit.edu/team/tournant-agathe-lisa-marie/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/hoda-rajaei/florida-international-university-unda
+  member: sid:person/hoda-rajaei
+  organization: sid:org/florida-international-university
+  role_title: Ph.D., Electrical and Computer Engineering
+  position_type: graduate_study
+  end_date: '2018'
+  evidence:
+  - url: https://gablab.mit.edu/team/rajaei-hoda/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Biomedical signal processing.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/hoda-rajaei/shiraz-university-unda
+  member: sid:person/hoda-rajaei
+  organization: sid:org/shiraz-university
+  role_title: M.S., Control Engineering
+  position_type: graduate_study
+  end_date: '2012'
+  evidence:
+  - url: https://gablab.mit.edu/team/rajaei-hoda/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/hoda-rajaei/shahid-bahonar-university-of-kerman-unda
+  member: sid:person/hoda-rajaei
+  organization: sid:org/shahid-bahonar-university-of-kerman
+  role_title: B.S., Electrical Engineering
+  position_type: undergraduate_study
+  end_date: '2005'
+  evidence:
+  - url: https://gablab.mit.edu/team/rajaei-hoda/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yingxing-feng/universiti-teknologi-petronas-unda
+  member: sid:person/yingxing-feng
+  organization: sid:org/universiti-teknologi-petronas
+  department: Centre for Intelligent Signal and Imaging Research
+  role_title: PhD candidate
+  position_type: graduate_study
+  evidence:
+  - url: https://www.merdekaaward.my/past-recipients/for-grants/2019/dr-feng-ying-xing
+    evidence_kind: news
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yingxing-feng/universiti-teknologi-petronas-2014
+  member: sid:person/yingxing-feng
+  organization: sid:org/universiti-teknologi-petronas
+  role_title: Teaching Assistant
+  position_type: employment
+  start_date: '2014'
+  end_date: '2017'
+  evidence:
+  - url: https://www.merdekaaward.my/past-recipients/for-grants/2019/dr-feng-ying-xing
+    evidence_kind: news
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/yingxing-feng/mit-unda
+  member: sid:person/yingxing-feng
+  organization: sid:org/mit
+  department: Department of Brain and Cognitive Sciences
+  role_title: Merdeka Award Grant for International Attachment
+  position_type: fellowship
+  evidence:
+  - url: https://www.merdekaaward.my/past-recipients/for-grants/2019/dr-feng-ying-xing
+    evidence_kind: news
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Four-month attachment.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jakub-kaczmarzyk/stony-brook-university-2019
+  member: sid:person/jakub-kaczmarzyk
+  organization: sid:org/stony-brook-university
+  department: Medical Scientist Training Program
+  role_title: MD-PhD candidate
+  position_type: graduate_study
+  start_date: '2019'
+  is_current: true
+  evidence:
+  - url: https://koolab.cshl.edu/people/jakub_kaczmarzyk/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jakub-kaczmarzyk/stony-brook-university-unda
+  member: sid:person/jakub-kaczmarzyk
+  organization: sid:org/stony-brook-university
+  department: Department of Biomedical Informatics
+  role_title: ''
+  position_type: graduate_study
+  is_current: true
+  evidence:
+  - url: https://pubmed.ncbi.nlm.nih.gov/41545684/
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2026-01-16'
+    note: Author affiliation.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/jakub-kaczmarzyk/cold-spring-harbor-laboratory-2021
+  member: sid:person/jakub-kaczmarzyk
+  organization: sid:org/cold-spring-harbor-laboratory
+  department: Simons Center for Quantitative Biology
+  role_title: Grad Student Researcher
+  position_type: graduate_study
+  start_date: '2021'
+  is_current: true
+  evidence:
+  - url: https://koolab.cshl.edu/people/jakub_kaczmarzyk/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Co-mentored by Joel Saltz and Peter Koo.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/dorota-jarecka/university-of-warsaw-unda
+  member: sid:person/dorota-jarecka
+  organization: sid:org/university-of-warsaw
+  department: Faculty of Physics
+  role_title: Ph.D. student, Atmospheric Physics
+  position_type: graduate_study
+  end_date: '2012'
+  evidence:
+  - url: https://gablab.mit.edu/team/jarecka-dorota/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/dorota-jarecka/university-of-warsaw-unda-2
+  member: sid:person/dorota-jarecka
+  organization: sid:org/university-of-warsaw
+  department: Faculty of Physics
+  role_title: M.S. student, Theoretical Physics
+  position_type: graduate_study
+  end_date: '2006'
+  evidence:
+  - url: https://gablab.mit.edu/team/jarecka-dorota/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/dorota-jarecka/mit-unda
+  member: sid:person/dorota-jarecka
+  organization: sid:org/mit
+  department: Gabrieli Lab
+  role_title: Research Scientist
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://gablab.mit.edu/team/jarecka-dorota/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nader-nikbakht/international-school-for-advanced-studies-sissa-2011
+  member: sid:person/nader-nikbakht
+  organization: sid:org/international-school-for-advanced-studies-sissa
+  department: Tactile Perception and Learning Lab
+  role_title: Graduate research fellow
+  position_type: graduate_study
+  start_date: '2011'
+  end_date: '2015'
+  evidence:
+  - url: https://nader.mit.edu/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Ph.D..
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nader-nikbakht/mit-unda
+  member: sid:person/nader-nikbakht
+  organization: sid:org/mit
+  department: Department of Brain and Cognitive Sciences / McGovern Institute for Brain Research
+  position_type: postdoc
+  evidence:
+  - url: https://doi.org/10.7554/eLife.66429
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2021-07-20'
+    note: Role not stated; position read from a publication affiliation (BCS and McGovern Institute, MIT).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/nader-nikbakht/mit-unda-2
+  member: sid:person/nader-nikbakht
+  organization: sid:org/mit
+  department: McGovern Institute for Brain Research
+  role_title: Research Scientist
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.1523/JNEUROSCI.1199-26.2026
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2026-11-11'
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/fabio-catania/politecnico-di-milano-unda
+  member: sid:person/fabio-catania
+  organization: sid:org/politecnico-di-milano
+  role_title: B.S., Computer Science and Engineering
+  position_type: undergraduate_study
+  end_date: '2015'
+  evidence:
+  - url: https://gablab.mit.edu/team/catania-fabio/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/fabio-catania/politecnico-di-milano-unda-2
+  member: sid:person/fabio-catania
+  organization: sid:org/politecnico-di-milano
+  role_title: M.S., Computer Science and Engineering
+  position_type: graduate_study
+  end_date: '2018'
+  evidence:
+  - url: https://gablab.mit.edu/team/catania-fabio/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/fabio-catania/politecnico-di-milano-unda-3
+  member: sid:person/fabio-catania
+  organization: sid:org/politecnico-di-milano
+  role_title: Ph.D., Information Technology
+  position_type: graduate_study
+  end_date: '2022'
+  evidence:
+  - url: https://gablab.mit.edu/team/catania-fabio/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/fabio-catania/mit-unda
+  member: sid:person/fabio-catania
+  organization: sid:org/mit
+  department: McGovern Institute for Brain Research
+  position_type: postdoc
+  evidence:
+  - url: https://doi.org/10.3389/fdgth.2026.1754426
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2026-03-16'
+    note: Role not stated; position read from a publication affiliation (McGovern Institute, MIT).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/maedbh-king/western-university-unda
+  member: sid:person/maedbh-king
+  organization: sid:org/western-university
+  role_title: Master's student
+  position_type: graduate_study
+  evidence:
+  - url: https://yangtan.mit.edu/?p=3275
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/maedbh-king/university-of-california-berkeley-unda
+  member: sid:person/maedbh-king
+  organization: sid:org/university-of-california-berkeley
+  role_title: Ph.D., Cognitive Neuroscience
+  position_type: graduate_study
+  end_date: '2022'
+  evidence:
+  - url: https://gablab.mit.edu/team/king-maedbh/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/maedbh-king/mit-2022
+  member: sid:person/maedbh-king
+  organization: sid:org/mit
+  department: K. Lisa Yang Integrative Computational Neuroscience Center
+  role_title: ICoN Center Fellow
+  position_type: fellowship
+  start_date: '2022'
+  end_date: '2025'
+  evidence:
+  - url: https://yangtan.mit.edu/?p=3275
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: 2022-2025.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/maedbh-king/mit-science-policy-review-unda
+  member: sid:person/maedbh-king
+  organization: sid:org/mit-science-policy-review
+  role_title: Joint Editor-in-Chief
+  position_type: employment
+  evidence:
+  - url: http://www.maedbhking.com/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/maedbh-king/trinity-college-dublin-unda
+  member: sid:person/maedbh-king
+  organization: sid:org/trinity-college-dublin
+  role_title: Strategy and Policy
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: http://www.maedbhking.com/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Leads research culture work.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/harsha-gazula/princeton-university-unda
+  member: sid:person/harsha-gazula
+  organization: sid:org/princeton-university
+  department: Department of Psychology and the Princeton Neuroscience Institute
+  position_type: employment
+  evidence:
+  - url: https://doi.org/10.1038/s41467-026-72170-9
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2026-04-17'
+    note: Role not stated; position read from a publication affiliation (Princeton Neuroscience Institute).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/harsha-gazula/massachusetts-general-hospital-harvard-medical-school-unda
+  member: sid:person/harsha-gazula
+  organization: sid:org/massachusetts-general-hospital
+  department: Athinoula A. Martinos Center for Biomedical Imaging
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.1371/journal.pone.0355740
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2026-08-17'
+    note: Role not stated; position read from a publication affiliation (Martinos Center, MGH/HMS).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/cairo-university-2015
+  member: sid:person/gasser-elbanna
+  organization: sid:org/cairo-university
+  role_title: B.Sc., Systems and Biomedical Engineering
+  position_type: undergraduate_study
+  start_date: 2015-09
+  end_date: 2020-08
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/ecole-polytechnique-federale-de-lausanne-epfl-2020
+  member: sid:person/gasser-elbanna
+  organization: sid:org/ecole-polytechnique-federale-de-lausanne-epfl
+  role_title: M.Sc., Neuroscience and Neuro-engineering
+  position_type: graduate_study
+  start_date: 2020-09
+  end_date: 2023-04
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/ecole-polytechnique-federale-de-lausanne-epfl-2021
+  member: sid:person/gasser-elbanna
+  organization: sid:org/ecole-polytechnique-federale-de-lausanne-epfl
+  role_title: ML & Data Visualization Research Assistant
+  position_type: employment
+  start_date: 2021-03
+  end_date: 2021-10
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/logitech-2021
+  member: sid:person/gasser-elbanna
+  organization: sid:org/logitech
+  role_title: Voice AI Intern
+  position_type: internship
+  start_date: 2021-09
+  end_date: 2022-02
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/idiap-research-institute-2023
+  member: sid:person/gasser-elbanna
+  organization: sid:org/idiap-research-institute
+  role_title: Speech Machine Learning Intern
+  position_type: internship
+  start_date: 2023-04
+  end_date: 2023-08
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/harvard-university-2023
+  member: sid:person/gasser-elbanna
+  organization: sid:org/harvard-university
+  department: Speech and Hearing Bioscience and Technology PhD program
+  role_title: A.M., Speech and Hearing Sciences
+  position_type: graduate_study
+  start_date: 2023-09
+  end_date: 2025-11
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/bose-2026
+  member: sid:person/gasser-elbanna
+  organization: sid:org/bose
+  role_title: Audio Machine Learning Intern
+  position_type: internship
+  start_date: 2026-06
+  end_date: 2026-08
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gasser-elbanna/harvard-university-2023-2
+  member: sid:person/gasser-elbanna
+  organization: sid:org/harvard-university
+  department: Speech and Hearing Bioscience and Technology PhD program
+  role_title: PhD student
+  position_type: graduate_study
+  start_date: 2023-09
+  is_current: true
+  evidence:
+  - url: https://gasserelbanna.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/christopher-j-markiewicz/university-of-tulsa-unda
+  member: sid:person/christopher-j-markiewicz
+  organization: sid:org/university-of-tulsa
+  role_title: BS Mathematics; BCS Computer Science
+  position_type: undergraduate_study
+  end_date: '2009'
+  evidence:
+  - url: https://effigies.github.io/curriculum_vitae/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/christopher-j-markiewicz/university-of-tulsa-2009
+  member: sid:person/christopher-j-markiewicz
+  organization: sid:org/university-of-tulsa
+  department: InSilico Research Group
+  role_title: Bioinformatics Programmer
+  position_type: employment
+  start_date: '2009'
+  end_date: '2010'
+  evidence:
+  - url: https://effigies.github.io/curriculum_vitae/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/christopher-j-markiewicz/laureate-institute-for-brain-research-2009
+  member: sid:person/christopher-j-markiewicz
+  organization: sid:org/laureate-institute-for-brain-research
+  role_title: Neuroinformatics Intern
+  position_type: internship
+  start_date: '2009'
+  end_date: '2010'
+  evidence:
+  - url: https://effigies.github.io/curriculum_vitae/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/christopher-j-markiewicz/boston-university-unda
+  member: sid:person/christopher-j-markiewicz
+  organization: sid:org/boston-university
+  role_title: PhD, Cognitive and Neural Systems
+  position_type: graduate_study
+  end_date: '2017'
+  evidence:
+  - url: https://effigies.github.io/curriculum_vitae/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/christopher-j-markiewicz/stanford-university-2017
+  member: sid:person/christopher-j-markiewicz
+  organization: sid:org/stanford-university
+  department: Center for Reproducible Neuroscience
+  role_title: Software Developer
+  position_type: employment
+  start_date: '2017'
+  end_date: '2023'
+  evidence:
+  - url: https://effigies.github.io/curriculum_vitae/cv.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/christopher-j-markiewicz/stanford-university-2023
+  member: sid:person/christopher-j-markiewicz
+  organization: sid:org/stanford-university
+  department: Department of Psychology
+  role_title: Senior Research Scholar
+  position_type: employment
+  start_date: '2023'
+  is_current: true
+  evidence:
+  - url: https://profiles.stanford.edu/christopher-markiewicz?tab=bio
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/megha-vemuri/mit-unda
+  member: sid:person/megha-vemuri
+  organization: sid:org/mit
+  role_title: BS in Computation and Cognition and in Linguistics and Philosophy
+  position_type: undergraduate_study
+  end_date: 2025-05
+  evidence:
+  - url: https://www.usief.org.in/?p=3617
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/megha-vemuri/national-brain-research-centre-unda
+  member: sid:person/megha-vemuri
+  organization: sid:org/national-brain-research-centre
+  department: Group of Dr. Arpan Banerjee
+  role_title: Fulbright-Nehru Fellow
+  position_type: fellowship
+  is_current: true
+  evidence:
+  - url: https://www.usief.org.in/?p=3617
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Neurolinguistics.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aakanksha-rana/telecom-paris-telecom-paristech-unda
+  member: sid:person/aakanksha-rana
+  organization: sid:org/telecom-paris-telecom-paristech
+  role_title: Ph.D.
+  position_type: graduate_study
+  end_date: 2018-03
+  evidence:
+  - url: https://v-sense.scss.tcd.ie/?p=809
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aakanksha-rana/trinity-college-dublin-unda
+  member: sid:person/aakanksha-rana
+  organization: sid:org/trinity-college-dublin
+  department: V-SENSE, School of Computer Science and Statistics
+  role_title: Research Fellow / Postdoctoral Researcher
+  position_type: postdoc
+  evidence:
+  - url: https://v-sense.scss.tcd.ie/?p=809
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aakanksha-rana/brigham-and-women-s-hospital-harvard-medical-school-unda
+  member: sid:person/aakanksha-rana
+  organization: sid:org/brigham-and-women-s-hospital-harvard-medical-school
+  department: Computational Neuroscience Outcomes Center, Department of Neurosurgery
+  position_type: employment
+  evidence:
+  - url: https://doi.org/10.3390/cancers17010139
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2025-01-04'
+    note: >-
+      Role not stated; position read from a publication affiliation (CNOC, BWH/HMS), co-listed with McGovern
+      Institute, MIT).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aakanksha-rana/johnson-johnson-unda
+  member: sid:person/aakanksha-rana
+  organization: sid:org/johnson-johnson
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.1016/j.bas.2025.104328
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2025-07-12'
+    note: >-
+      Role not stated; position read from a publication affiliation (Johnson & Johnson Inc, USA), co-listed
+      with CNOC, BWH/HMS).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alice-bizeul/ecole-polytechnique-federale-de-lausanne-epfl-2014
+  member: sid:person/alice-bizeul
+  organization: sid:org/ecole-polytechnique-federale-de-lausanne-epfl
+  role_title: Bachelor's and Master's in Life Sciences Engineering
+  position_type: undergraduate_study
+  start_date: 2014-09
+  evidence:
+  - url: https://alicebizeul.github.io
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alice-bizeul/eth-zurich-2021
+  member: sid:person/alice-bizeul
+  organization: sid:org/eth-zurich
+  department: Department of Computer Science
+  role_title: PhD student in Computer Science; ETH AI Center fellow
+  position_type: graduate_study
+  start_date: 2021-09
+  end_date: '2026'
+  evidence:
+  - url: https://alicebizeul.github.io
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alice-bizeul/amazon-science-2023
+  member: sid:person/alice-bizeul
+  organization: sid:org/amazon-science
+  role_title: Research intern
+  position_type: internship
+  start_date: 2023-11
+  evidence:
+  - url: https://alicebizeul.github.io
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alice-bizeul/apple-2025
+  member: sid:person/alice-bizeul
+  organization: sid:org/apple
+  department: Machine Learning Research
+  role_title: Research intern
+  position_type: internship
+  start_date: 2025-04
+  evidence:
+  - url: https://alicebizeul.github.io
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/alice-bizeul/apple-2026
+  member: sid:person/alice-bizeul
+  organization: sid:org/apple
+  department: Machine Learning Research
+  role_title: Research Scientist
+  position_type: employment
+  start_date: 2026-03
+  is_current: true
+  evidence:
+  - url: https://alicebizeul.github.io
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/university-of-california-berkeley-2007
+  member: sid:person/kevin-sitek
+  organization: sid:org/university-of-california-berkeley
+  department: Department of Linguistics
+  role_title: BA, Linguistics and Cognitive Science
+  position_type: undergraduate_study
+  start_date: '2007'
+  end_date: '2011'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Honors.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/university-of-california-berkeley-2009
+  member: sid:person/kevin-sitek
+  organization: sid:org/university-of-california-berkeley
+  department: Phonology Laboratory, Department of Linguistics
+  role_title: Undergraduate/Staff Research Assistant
+  position_type: employment
+  start_date: '2009'
+  end_date: '2011'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/san-francisco-va-medical-center-ncire-2011
+  member: sid:person/kevin-sitek
+  organization: sid:org/san-francisco-va-medical-center-ncire
+  department: Brain Imaging and EEG Laboratory
+  role_title: Staff Research Assistant I/II
+  position_type: employment
+  start_date: '2011'
+  end_date: '2013'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/harvard-university-2013
+  member: sid:person/kevin-sitek
+  organization: sid:org/harvard-university
+  department: Speech and Hearing Bioscience and Technology, Division of Medical Sciences
+  role_title: PhD, Speech and Hearing Bioscience and Technology
+  position_type: graduate_study
+  start_date: '2013'
+  end_date: '2019'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/mit-2014
+  member: sid:person/kevin-sitek
+  organization: sid:org/mit
+  department: Gabrieli Laboratory, McGovern Institute for Brain Research
+  role_title: Graduate Student Researcher
+  position_type: graduate_study
+  start_date: '2014'
+  end_date: '2019'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/baylor-college-of-medicine-2019
+  member: sid:person/kevin-sitek
+  organization: sid:org/baylor-college-of-medicine
+  department: Department of Neuroscience
+  role_title: Postdoctoral Associate
+  position_type: postdoc
+  start_date: '2019'
+  end_date: '2021'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/university-of-pittsburgh-2021
+  member: sid:person/kevin-sitek
+  organization: sid:org/university-of-pittsburgh
+  department: Department of Communication Science and Disorders
+  role_title: Postdoctoral Associate
+  position_type: postdoc
+  start_date: '2021'
+  end_date: '2021'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/university-of-pittsburgh-2021-2
+  member: sid:person/kevin-sitek
+  organization: sid:org/university-of-pittsburgh
+  department: Department of Communication Science and Disorders
+  role_title: Research Scientist
+  position_type: employment
+  start_date: '2021'
+  end_date: '2023'
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/northwestern-university-2023
+  member: sid:person/kevin-sitek
+  organization: sid:org/northwestern-university
+  department: Roxelyn and Richard Pepper Department of Communication Sciences and Disorders
+  role_title: Research Assistant Professor
+  position_type: employment
+  start_date: '2023'
+  is_current: true
+  evidence:
+  - url: https://sitek.github.io/rendercv_output/Kevin_R_Sitek_CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kevin-sitek/the-university-of-texas-at-dallas-2027
+  member: sid:person/kevin-sitek
+  organization: sid:org/the-university-of-texas-at-dallas
+  department: Speech, Language, and Hearing, School of Behavioral and Brain Sciences
+  role_title: Tenure-Track Assistant Professor
+  position_type: employment
+  start_date: 2027-01
+  evidence:
+  - url: https://sitek.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Incoming.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/smruti-padhy/indian-institute-of-technology-guwahati-unda
+  member: sid:person/smruti-padhy
+  organization: sid:org/indian-institute-of-technology-guwahati
+  role_title: M.Tech., Computer Science and Engineering
+  position_type: graduate_study
+  evidence:
+  - url: https://tacc.utexas.edu/about/staff-directory/smruti-padhy/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/smruti-padhy/indian-institute-of-technology-delhi-unda
+  member: sid:person/smruti-padhy
+  organization: sid:org/indian-institute-of-technology-delhi
+  role_title: Ph.D., Computer Science and Engineering
+  position_type: graduate_study
+  evidence:
+  - url: https://tacc.utexas.edu/about/staff-directory/smruti-padhy/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/smruti-padhy/university-of-illinois-urbana-champaign-unda
+  member: sid:person/smruti-padhy
+  organization: sid:org/university-of-illinois-urbana-champaign
+  role_title: academic position
+  position_type: employment
+  evidence:
+  - url: https://tacc.utexas.edu/about/staff-directory/smruti-padhy/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Title not stated.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/smruti-padhy/texas-advanced-computing-center-the-university-of-texas-at-austin-2018
+  member: sid:person/smruti-padhy
+  organization: sid:org/texas-advanced-computing-center-the-university-of-texas-at-austin
+  department: Cloud & Interactive Computing Group
+  role_title: Engineering Scientist
+  position_type: employment
+  start_date: '2018'
+  is_current: true
+  evidence:
+  - url: https://tacc.utexas.edu/about/staff-directory/smruti-padhy/
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rahul-brito/harvard-university-2020
+  member: sid:person/rahul-brito
+  organization: sid:org/harvard-university
+  department: Harvard Program in Speech and Hearing Bioscience and Technology, Harvard Medical School
+  role_title: Doctoral candidate
+  position_type: graduate_study
+  start_date: '2020'
+  is_current: true
+  evidence:
+  - url: https://shbtphd.hms.harvard.edu/people/rahul-brito.md
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Entered program 2020; advisors Satrajit Ghosh and Einat Liebenthal.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/tek-raj-chhetri/cair-nepal-unda
+  member: sid:person/tek-raj-chhetri
+  organization: sid:org/cair-nepal
+  role_title: Founder
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://tekrajchhetri.com/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/tek-raj-chhetri/university-of-innsbruck-unda
+  member: sid:person/tek-raj-chhetri
+  organization: sid:org/university-of-innsbruck
+  department: Semantic Technology Institute, Department of Computer Science
+  role_title: PhD student
+  position_type: graduate_study
+  evidence:
+  - url: https://sti-innsbruck.at/node/24693
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Contributor to smashHit and KI-Net EU projects.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debbie-burdinski/harvard-mit-program-in-health-sciences-and-technology-unda
+  member: sid:person/debbie-burdinski
+  organization: sid:org/harvard-mit-program-in-health-sciences-and-technology
+  department: Harvard-MIT MD-PhD Program (HST MD track
+  role_title: M.D.-Ph.D. candidate
+  position_type: graduate_study
+  is_current: true
+  evidence:
+  - url: https://gablab.mit.edu/?p=6039
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debbie-burdinski/mit-unda
+  member: sid:person/debbie-burdinski
+  organization: sid:org/mit
+  department: Gabrieli Lab, McGovern Institute for Brain Research
+  role_title: Graduate Student
+  position_type: graduate_study
+  evidence:
+  - url: https://gablab.mit.edu/?p=6039
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debbie-burdinski/harvard-college-unda
+  member: sid:person/debbie-burdinski
+  organization: sid:org/harvard-college
+  role_title: Resident Tutor; Women in STEM mentor
+  position_type: employment
+  evidence:
+  - url: https://germanamericanconference.org/team/debbie-burdinski
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    source_date: '2023'
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/scigantic-inc-2026
+  member: sid:person/aaron-kanzer
+  organization: sid:org/scigantic-inc
+  role_title: Founder
+  position_type: employment
+  start_date: '2026'
+  is_current: true
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/generate-biomedicines-2025
+  member: sid:person/aaron-kanzer
+  organization: sid:org/generate-biomedicines
+  role_title: Senior Software Engineer, ML Operations
+  position_type: employment
+  start_date: '2025'
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/broad-institute-of-mit-and-harvard-2022
+  member: sid:person/aaron-kanzer
+  organization: sid:org/broad-institute-of-mit-and-harvard
+  role_title: Senior Software Engineer
+  position_type: employment
+  start_date: '2022'
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/pathai-2019
+  member: sid:person/aaron-kanzer
+  organization: sid:org/pathai
+  role_title: Software Engineer
+  position_type: employment
+  start_date: '2019'
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/northeastern-university-unda
+  member: sid:person/aaron-kanzer
+  organization: sid:org/northeastern-university
+  role_title: Master of Science, Computer Science; Graduate Research and Teaching Assistant
+  position_type: graduate_study
+  end_date: 2020-04
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: AI specialization.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/massachusetts-bay-transportation-authority-2014
+  member: sid:person/aaron-kanzer
+  organization: sid:org/massachusetts-bay-transportation-authority
+  role_title: Policy Aide
+  position_type: employment
+  start_date: '2014'
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: medium
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/aaron-kanzer/northeastern-university-unda-2
+  member: sid:person/aaron-kanzer
+  organization: sid:org/northeastern-university
+  role_title: Bachelor of Science, Economics and Political Science
+  position_type: undergraduate_study
+  end_date: 2016-05
+  evidence:
+  - url: https://aaronkanzer.github.io/
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/edward-gaibor/john-hancock-manulife-unda
+  member: sid:person/edward-gaibor
+  organization: sid:org/john-hancock-manulife
+  role_title: Part-time Software Engineer, GenAI team
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://edwardgaibor.me
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Full stack.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/edward-gaibor/massachusetts-general-hospital-harvard-medical-school-unda
+  member: sid:person/edward-gaibor
+  organization: sid:org/massachusetts-general-hospital
+  role_title: LINC Research Fellow
+  position_type: fellowship
+  is_current: true
+  evidence:
+  - url: https://edwardgaibor.me
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/edward-gaibor/university-of-massachusetts-boston-unda
+  member: sid:person/edward-gaibor
+  organization: sid:org/university-of-massachusetts-boston
+  department: Department of Computer Science
+  role_title: Undergraduate student, Computer Science; research in the Machine Psychology lab
+  position_type: undergraduate_study
+  end_date: '2026'
+  evidence:
+  - url: https://edwardgaibor.me
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Expected Spring 2026.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/northeastern-university-2022
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/northeastern-university
+  department: College of Arts, Media and Design
+  role_title: Assistant Professor; Director of the INTERACT Animal Lab
+  position_type: employment
+  start_date: '2022'
+  is_current: true
+  evidence:
+  - url: https://www.khoury.northeastern.edu/people/rebecca-kleinberger
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Humanics and AI.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/mit-2022
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/mit
+  department: MIT Media Lab
+  role_title: Affiliate Researcher
+  position_type: visiting
+  start_date: '2022'
+  is_current: true
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/harman-international-2021
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/harman-international
+  role_title: Disruptive Research Strategist
+  position_type: employment
+  start_date: '2021'
+  end_date: '2022'
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Held with Research Scientist, MIT.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/mit-2012
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/mit
+  department: MIT Media Lab, Opera of the Future group
+  role_title: Ph.D. Research Assistant
+  position_type: graduate_study
+  start_date: '2012'
+  end_date: '2020'
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Ph.D. Media Arts and Sciences 2020; M.S. 2014.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/microsoft-research-2016
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/microsoft-research
+  department: Assistive Technology
+  role_title: Research Intern
+  position_type: internship
+  start_date: '2016'
+  end_date: '2016'
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/university-college-london-unda
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/university-college-london
+  role_title: MRes, VR and Computer Graphics
+  position_type: graduate_study
+  end_date: '2012'
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/mit-2010
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/mit
+  department: MIT Media Lab, Fluid Interfaces group
+  role_title: Invited Researcher
+  position_type: visiting
+  start_date: '2010'
+  end_date: '2010'
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/rebecca-kleinberger/arts-et-metiers-paristech-ensam-unda
+  member: sid:person/rebecca-kleinberger
+  organization: sid:org/arts-et-metiers-paristech-ensam
+  role_title: M.Eng.; B.S. Mathematics and Engineering
+  position_type: graduate_study
+  end_date: '2011'
+  evidence:
+  - url: https://web.media.mit.edu/~rebklein/CV.pdf
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: 2011. 2010.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/mathias-goncalves/stanford-university-unda
+  member: sid:person/mathias-goncalves
+  organization: sid:org/stanford-university
+  department: Department of Psychology
+  role_title: Software Developer 2
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://psychology.stanford.edu/people/mathias-goncalves
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kate-bentley/spring-health-unda
+  member: sid:person/kate-bentley
+  organization: sid:org/spring-health
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.1037/abn0001152
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2026-09-24'
+    note: Role not stated; position read from a publication affiliation (role not stated).
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kate-bentley/massachusetts-general-hospital-unda
+  member: sid:person/kate-bentley
+  organization: sid:org/massachusetts-general-hospital
+  department: Department of Psychiatry
+  role_title: Non-MD Clinical Investigator, Assistant Professor; Psychologist
+  position_type: employment
+  evidence:
+  - url: https://researchers.mgh.harvard.edu/profile/2502116/Kate-Bentley
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Also Assistant Professor of Psychology, Harvard Medical School.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kate-bentley/harvard-university-unda
+  member: sid:person/kate-bentley
+  organization: sid:org/harvard-university
+  department: Department of Psychology, Nock Lab
+  role_title: Associate
+  position_type: visiting
+  evidence:
+  - url: https://psychology.fas.harvard.edu/people/kate-bentley.md
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: medium
+    note: Fellows and Associates.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/kate-bentley/boston-university-unda
+  member: sid:person/kate-bentley
+  organization: sid:org/boston-university
+  department: Graduate School of Arts & Sciences
+  role_title: PhD
+  position_type: graduate_study
+  end_date: '2017'
+  evidence:
+  - url: https://researchers.mgh.harvard.edu/profile/2502116/Kate-Bentley
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debanjan-ghosh/analog-devices-unda
+  member: sid:person/debanjan-ghosh
+  organization: sid:org/analog-devices
+  department: Edge AI team
+  role_title: Principal Research Scientist
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://debanjanghosh.github.io
+    evidence_kind: personal_site
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debanjan-ghosh/educational-testing-service-unda
+  member: sid:person/debanjan-ghosh
+  organization: sid:org/educational-testing-service
+  department: Research & Development
+  role_title: Research Scientist
+  position_type: employment
+  evidence:
+  - url: https://www.ets.org/research/author-bio/Ghosh-Debanjan.html
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+    note: Led a Generative AI product development team; automated scoring for GRE/TOEFL essays.
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debanjan-ghosh/rutgers-university-unda
+  member: sid:person/debanjan-ghosh
+  organization: sid:org/rutgers-university
+  role_title: Ph.D. in Information Science
+  position_type: graduate_study
+  end_date: '2018'
+  evidence:
+  - url: https://www.ets.org/research/author-bio/Ghosh-Debanjan.html
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debanjan-ghosh/thomson-reuters-unda
+  member: sid:person/debanjan-ghosh
+  organization: sid:org/thomson-reuters
+  department: Research
+  role_title: Senior Software Engineer
+  position_type: employment
+  evidence:
+  - url: https://www.ets.org/research/author-bio/Ghosh-Debanjan.html
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/debanjan-ghosh/university-at-buffalo-unda
+  member: sid:person/debanjan-ghosh
+  organization: sid:org/university-at-buffalo
+  role_title: M.S. in Computer Science
+  position_type: graduate_study
+  end_date: '2006'
+  evidence:
+  - url: https://www.ets.org/research/author-bio/Ghosh-Debanjan.html
+    evidence_kind: institutional_page
+    retrieved_on: '2026-11-28'
+    confidence: high
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:position/gregory-ciccarelli/mit-lincoln-laboratory-unda
+  member: sid:person/gregory-ciccarelli
+  organization: sid:org/mit-lincoln-laboratory
+  department: Bioengineering Systems and Technologies
+  position_type: employment
+  is_current: true
+  evidence:
+  - url: https://doi.org/10.21437/interspeech.2026-2777
+    evidence_kind: publication_affiliation
+    retrieved_on: '2026-11-28'
+    confidence: high
+    source_date: '2026'
+    note: >-
+      Role not stated; position read from a publication affiliation (role not stated; lab records say
+      Technical Staff).
+  created: '2026-11-28'
+  derived_from:
+  - web-research

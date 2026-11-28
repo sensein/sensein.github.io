@@ -1,0 +1,451 @@
+# Places organizations are located in.
+# Schema: schema/sensein.yaml. Build: python3 scripts/kg/build.py
+
+places:
+- id: sid:place/austin-us
+  name: Austin, US
+  address_locality: Austin
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/baltimore-us
+  name: Baltimore, US
+  address_locality: Baltimore
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/berkeley-us
+  name: Berkeley, US
+  address_locality: Berkeley
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/bethesda-us
+  name: Bethesda, US
+  address_locality: Bethesda
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/boston-us
+  name: Boston, US
+  address_locality: Boston
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/buenos-aires-ar
+  name: Buenos Aires, AR
+  address_locality: Buenos Aires
+  address_country: AR
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/buffalo-us
+  name: Buffalo, US
+  address_locality: Buffalo
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/burlington-us
+  name: Burlington, US
+  address_locality: Burlington
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/cambridge-gb
+  name: Cambridge, GB
+  address_locality: Cambridge
+  address_country: GB
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/cambridge-us
+  name: Cambridge, US
+  address_locality: Cambridge
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/cold-spring-harbor-us
+  name: Cold Spring Harbor, US
+  address_locality: Cold Spring Harbor
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/columbus-us
+  name: Columbus, US
+  address_locality: Columbus
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/daejeon-kr
+  name: Daejeon, KR
+  address_locality: Daejeon
+  address_country: KR
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/dallas-us
+  name: Dallas, US
+  address_locality: Dallas
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/dublin-ie
+  name: Dublin, IE
+  address_locality: Dublin
+  address_country: IE
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/evanston-us
+  name: Evanston, US
+  address_locality: Evanston
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/giza-eg
+  name: Giza, EG
+  address_locality: Giza
+  address_country: EG
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/groningen-nl
+  name: Groningen, NL
+  address_locality: Groningen
+  address_country: NL
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/gurugram-in
+  name: Gurugram, IN
+  address_locality: Gurugram
+  address_country: IN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/guwahati-in
+  name: Guwahati, IN
+  address_locality: Guwahati
+  address_country: IN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/hanover-us
+  name: Hanover, US
+  address_locality: Hanover
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/houston-us
+  name: Houston, US
+  address_locality: Houston
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/innsbruck-at
+  name: Innsbruck, AT
+  address_locality: Innsbruck
+  address_country: AT
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/kerman-ir
+  name: Kerman, IR
+  address_locality: Kerman
+  address_country: IR
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/kharagpur-in
+  name: Kharagpur, IN
+  address_locality: Kharagpur
+  address_country: IN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/la-jolla-us
+  name: La Jolla, US
+  address_locality: La Jolla
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/lausanne-ch
+  name: Lausanne, CH
+  address_locality: Lausanne
+  address_country: CH
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/lexington-us
+  name: Lexington, US
+  address_locality: Lexington
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/london-ca
+  name: London, CA
+  address_locality: London
+  address_country: CA
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/london-gb
+  name: London, GB
+  address_locality: London
+  address_country: GB
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/manipal-in
+  name: Manipal, IN
+  address_locality: Manipal
+  address_country: IN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/martigny-ch
+  name: Martigny, CH
+  address_locality: Martigny
+  address_country: CH
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/medford-us
+  name: Medford, US
+  address_locality: Medford
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/miami-us
+  name: Miami, US
+  address_locality: Miami
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/milan-it
+  name: Milan, IT
+  address_locality: Milan
+  address_country: IT
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/munich-de
+  name: Munich, DE
+  address_locality: Munich
+  address_country: DE
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/nashville-us
+  name: Nashville, US
+  address_locality: Nashville
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/new-delhi-in
+  name: New Delhi, IN
+  address_locality: New Delhi
+  address_country: IN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/new-york-us
+  name: New York, US
+  address_locality: New York
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/paris-fr
+  name: Paris, FR
+  address_locality: Paris
+  address_country: FR
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/philadelphia-us
+  name: Philadelphia, US
+  address_locality: Philadelphia
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/pilani-in
+  name: Pilani, IN
+  address_locality: Pilani
+  address_country: IN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/pittsburgh-us
+  name: Pittsburgh, US
+  address_locality: Pittsburgh
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/princeton-us
+  name: Princeton, US
+  address_locality: Princeton
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/san-francisco-us
+  name: San Francisco, US
+  address_locality: San Francisco
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/santa-barbara-us
+  name: Santa Barbara, US
+  address_locality: Santa Barbara
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/seoul-kr
+  name: Seoul, KR
+  address_locality: Seoul
+  address_country: KR
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/seri-iskandar-my
+  name: Seri Iskandar, MY
+  address_locality: Seri Iskandar
+  address_country: MY
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/shanghai-cn
+  name: Shanghai, CN
+  address_locality: Shanghai
+  address_country: CN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/shiraz-ir
+  name: Shiraz, IR
+  address_locality: Shiraz
+  address_country: IR
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/singapore-sg
+  name: Singapore, SG
+  address_locality: Singapore
+  address_country: SG
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/stanford-us
+  name: Stanford, US
+  address_locality: Stanford
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/stony-brook-us
+  name: Stony Brook, US
+  address_locality: Stony Brook
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/tempe-us
+  name: Tempe, US
+  address_locality: Tempe
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/trento-it
+  name: Trento, IT
+  address_locality: Trento
+  address_country: IT
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/trieste-it
+  name: Trieste, IT
+  address_locality: Trieste
+  address_country: IT
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/tulsa-us
+  name: Tulsa, US
+  address_locality: Tulsa
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/university-park-us
+  name: University Park, US
+  address_locality: University Park
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/urbana-us
+  name: Urbana, US
+  address_locality: Urbana
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/us
+  name: United States
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/warsaw-pl
+  name: Warsaw, PL
+  address_locality: Warsaw
+  address_country: PL
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/willow-grove-us
+  name: Willow Grove, US
+  address_locality: Willow Grove
+  address_country: US
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/wuhan-cn
+  name: Wuhan, CN
+  address_locality: Wuhan
+  address_country: CN
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:place/zurich-ch
+  name: Zurich, CH
+  address_locality: Zurich
+  address_country: CH
+  created: '2026-11-28'
+  derived_from:
+  - web-research

@@ -27,3 +27,4 @@ pnpm-debug.log*
 build/
 public/kg/
 src/generated/
+__pycache__/

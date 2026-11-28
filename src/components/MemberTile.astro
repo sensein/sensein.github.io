@@ -1,8 +1,9 @@
 ---
 /**
  * Compact, expandable row for a past member. The summary line carries the
- * name, role and years so the alumni list is readable without opening
- * anything; the expanded panel adds the full role text, links and education.
+ * name, role and years, and where the person is now, so the alumni list is
+ * readable without opening anything; the expanded panel adds the full role
+ * text, links, career path and education.
  */
 import type { TeamMember } from "~/lib/data";
 import { memberEducations, personSlug } from "~/lib/data";
@@ -20,15 +21,17 @@ const slug = personSlug(member.name);
 // Plain-text role for the one-line summary (info may contain inline HTML).
 const role = (member.info ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const summary = [role, member.duration].filter(Boolean).join(" · ");
+const path = member.path ?? [];
 const hasDetails =
   role.length > 0 ||
+  path.length > 0 ||
   (showEducation && educations.length > 0) ||
-  Boolean(member.website || member.github || member.linkedin || member.scholar || member.orcid || member.twitter || member.bluesky || member.email);
+  Boolean(member.website || member.github || member.linkedin || member.scholar || member.orcid || member.twitter || member.bluesky || member.mastodon || member.email);
 ---
 <details
   id={slug}
   data-person
-  data-search={`${member.name} ${role}`.toLowerCase()}
+  data-search={`${member.name} ${role} ${member.now ?? ""}`.toLowerCase()}
   class="group scroll-mt-20 rounded-lg border border-(--color-border) bg-(--color-canvas) hover:border-(--color-border-strong) transition-colors target:ring-2 target:ring-(--color-accent) open:border-(--color-border-strong)"
 >
   <summary
@@ -46,6 +49,11 @@ const hasDetails =
       <p class="font-medium text-(--color-ink) text-sm leading-tight truncate">{member.name}</p>
       {summary && (
         <p class="mt-0.5 text-xs text-(--color-ink-muted) leading-tight truncate" title={summary}>{summary}</p>
+      )}
+      {member.now && (
+        <p class="mt-0.5 text-xs text-(--color-ink) leading-tight truncate" title={`Now: ${member.now}`}>
+          <span class="text-(--color-ink-faint)">Now:</span> {member.now}
+        </p>
       )}
     </div>
     {hasDetails && (
@@ -71,6 +79,16 @@ const hasDetails =
         <p class="text-sm text-(--color-ink-muted) leading-snug" set:html={member.info} />
       )}
       <SocialLinks member={member} showEmail class="mt-2" />
+      {path.length > 0 && (
+        <ol class="mt-2 space-y-1 text-xs leading-snug" aria-label="Career path">
+          {path.map((step) => (
+            <li class="flex gap-2">
+              <span class="shrink-0 w-[4.5rem] tabular-nums text-(--color-ink-faint)">{step.when ?? ""}</span>
+              <span class={step.lab ? "text-(--color-ink-muted)" : "text-(--color-ink)"}>{step.text}</span>
+            </li>
+          ))}
+        </ol>
+      )}
       {showEducation && educations.length > 0 && (
         <ul class="mt-2 space-y-0.5 text-xs text-(--color-ink-muted) leading-snug">
           {educations.map((e) => <li set:html={e} />)}

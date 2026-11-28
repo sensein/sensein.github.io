@@ -1,0 +1,299 @@
+# Software repositories the lab's projects and publications point to.
+# Schema: schema/sensein.yaml. Build: python3 scripts/kg/build.py
+
+repositories:
+- id: sid:repo/github/brain-bican/bkbit
+  name: brain-bican/bkbit
+  url: https://github.com/brain-bican/bkbit
+  projects:
+  - sid:project/bican-knowledgebase
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/brain-bican/models
+  name: brain-bican/models
+  url: https://github.com/brain-bican/models
+  projects:
+  - sid:project/bican-knowledgebase
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/danielmlow/construct-tracker
+  name: danielmlow/construct-tracker
+  url: https://github.com/danielmlow/construct-tracker
+  maintainers:
+  - sid:person/daniel-m-low
+  referenced_by:
+  - DOI:10.1037/abn0001152
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/danielmlow/reddit
+  name: danielmlow/reddit
+  url: https://github.com/danielmlow/reddit
+  maintainers:
+  - sid:person/daniel-m-low
+  projects:
+  - sid:project/covid-reddit-mental-health
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/danielmlow/review
+  name: danielmlow/review
+  url: https://github.com/danielmlow/review
+  maintainers:
+  - sid:person/daniel-m-low
+  projects:
+  - sid:project/psychiatric-speech-review
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/danielmlow/text_psychometrics
+  name: danielmlow/text_psychometrics
+  url: https://github.com/danielmlow/text_psychometrics
+  maintainers:
+  - sid:person/daniel-m-low
+  referenced_by:
+  - DOI:10.1371/journal.pdig.0001757
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/drivendataorg/goodnight-moon
+  name: drivendataorg/goodnight-moon
+  url: https://github.com/drivendataorg/goodnight-moon
+  projects:
+  - sid:project/readnet
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/neuronets/nobrainer
+  name: neuronets/nobrainer
+  url: https://github.com/neuronets/nobrainer
+  projects:
+  - sid:project/nobrainer
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/neuronets/nobrainer-zoo
+  name: neuronets/nobrainer-zoo
+  url: https://github.com/neuronets/nobrainer-zoo
+  projects:
+  - sid:project/nobrainer
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/neuronets/trained-models
+  name: neuronets/trained-models
+  url: https://github.com/neuronets/trained-models
+  projects:
+  - sid:project/nobrainer
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/nipy/nipype
+  name: nipy/nipype
+  url: https://github.com/nipy/nipype
+  projects:
+  - sid:project/nipype-pydra
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/nipype/nipype2pydra
+  name: nipype/nipype2pydra
+  url: https://github.com/nipype/nipype2pydra
+  projects:
+  - sid:project/nipype-pydra
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/nipype/pydra
+  name: nipype/pydra
+  url: https://github.com/nipype/pydra
+  projects:
+  - sid:project/nipype-pydra
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/pennlinc/babs
+  name: PennLINC/babs
+  url: https://github.com/PennLINC/babs
+  projects:
+  - sid:project/repronim
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/repronim/neurodocker
+  name: repronim/neurodocker
+  url: https://github.com/repronim/neurodocker
+  projects:
+  - sid:project/repronim
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/repronim/reproschema
+  name: ReproNim/reproschema
+  url: https://github.com/ReproNim/reproschema
+  projects:
+  - sid:project/repronim
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/asd-ai-scoping-review
+  name: sensein/asd-ai-scoping-review
+  url: https://github.com/sensein/asd-ai-scoping-review
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/sails
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/b2aiprep
+  name: sensein/b2aiprep
+  url: https://github.com/sensein/b2aiprep
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/bridge2ai-voice
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/generate-avatar-animations
+  name: sensein/generate-avatar-animations
+  url: https://github.com/sensein/generate-avatar-animations
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/riverst-kiva
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/interactive-avatar
+  name: sensein/interactive-avatar
+  url: https://github.com/sensein/interactive-avatar
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/riverst-kiva
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/interactive-avatar-orchestrator
+  name: sensein/interactive-avatar-orchestrator
+  url: https://github.com/sensein/interactive-avatar-orchestrator
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/riverst-kiva
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/mumblemelody_long
+  name: sensein/MumbleMelody_Long
+  url: https://github.com/sensein/MumbleMelody_Long
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/mumble-melody
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/ohbm2026
+  name: sensein/ohbm2026
+  url: https://github.com/sensein/ohbm2026
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/abstract-atlas
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/readnet_survey
+  name: sensein/readnet_survey
+  url: https://github.com/sensein/readnet_survey
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/readnet
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/riverst
+  name: sensein/riverst
+  url: https://github.com/sensein/riverst
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/riverst-kiva
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/sailsprep
+  name: sensein/sailsprep
+  url: https://github.com/sensein/sailsprep
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/sails
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/senselab
+  name: sensein/senselab
+  url: https://github.com/sensein/senselab
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/senselab
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/structsense
+  name: sensein/structsense
+  url: https://github.com/sensein/structsense
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/structsense
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
+- id: sid:repo/github/sensein/stuttering_survey
+  name: sensein/Stuttering_survey
+  url: https://github.com/sensein/Stuttering_survey
+  maintainers:
+  - sid:org/sensein
+  projects:
+  - sid:project/mumble-melody
+  created: '2026-11-28'
+  curation_notes:
+  - Derived from the links on project records and the code_repository of publication records. Maintainers are set
+    only where the GitHub owner is the lab or a person in the graph.
