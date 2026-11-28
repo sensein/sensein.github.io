@@ -1,4 +1,5 @@
-# People: current and past lab members, and external collaborators. Roles in the lab are in memberships.yaml.
+# People: current and past lab members, and external collaborators. Roles in the lab are in memberships.yaml;
+# positions elsewhere (career paths) are in positions.yaml.
 # Schema: schema/sensein.yaml. Build: python3 scripts/kg/build.py
 
 people:
@@ -16,13 +17,36 @@ people:
   - service: x
     account_name: satra_
     url: https://x.com/satra_
-  cv: http://satra.cogitatum.org/assets/CV_Latest.pdf
+  - service: google_scholar
+    account_name: QnYCqUsAAAAJ
+    url: https://scholar.google.com/citations?user=QnYCqUsAAAAJ
+    evidence:
+    - url: https://gablab.mit.edu/team/ghosh-satrajit/
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his Gabrieli Lab MIT profile.
+  - service: linkedin
+    account_name: satra
+    url: https://www.linkedin.com/in/satra/
+    evidence:
+    - url: https://gablab.mit.edu/team/ghosh-satrajit/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his Gabrieli Lab MIT profile.
   education:
   - statement: PhD Cognitive and Neural Systems, Boston University
   - statement: BS(Honors) Information Systems and Computer Science, National University of Singapore
+  cv: http://satra.cogitatum.org/assets/CV_Latest.pdf
+  affiliations:
+  - sid:org/mit
+  - sid:org/harvard-medical-school
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/olga-vieira
   name: Olga Vieira
   slug: olga-vieira
@@ -30,9 +54,13 @@ people:
   image: sid:image/people/olga-vieira
   education:
   - statement: AA, Accounting, Krasnodar Polytechnic Institute
+  affiliations:
+  - sid:org/mit
   created: '2025-10-28'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/dorota-jarecka
   name: Dorota Jarecka
   slug: dorota-jarecka
@@ -49,8 +77,10 @@ people:
   education:
   - statement: PhD Atmospheric Physics, University of Warsaw
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/rahul-brito
   name: Rahul Brito
   slug: rahul-brito
@@ -62,19 +92,37 @@ people:
     url: https://github.com/Rahul-Brito
   education:
   - statement: BS Bioengineering, University of Washington
+  affiliations:
+  - sid:org/harvard-university
   created: '2022-04-28'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/meral-hacikamiloglu
   name: Meral Hacikamiloglu
   slug: meral-hacikamiloglu
   email: meral@mit.edu
   image: sid:image/people/meral-hacikamiloglu
+  accounts:
+  - service: linkedin
+    account_name: meralh
+    url: https://www.linkedin.com/in/meralh/
+    evidence:
+    - url: https://gablab.mit.edu/team/hacikamiloglu-meral/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her Gabrieli Lab MIT profile.
   education:
   - statement: B.S. in Molecular & Cellular Biology, Vanderbilt University
+  affiliations:
+  - sid:org/mit
   created: '2023-01-12'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/nima-dehghani
   name: Nima Dehghani
   slug: nima-dehghani
@@ -82,14 +130,64 @@ people:
   orcid: ORCID:0000-0003-2032-8903
   email: nima.dehghani@mit.edu
   image: sid:image/people/nima-dehghani
+  accounts:
+  - service: github
+    account_name: neurovium
+    url: https://github.com/neurovium
+    evidence:
+    - url: https://neurovium.github.io/about/
+      evidence_kind: github_profile
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
+  - service: google_scholar
+    account_name: acFMrVUAAAAJ
+    url: https://scholar.google.com/citations?user=acFMrVUAAAAJ
+    evidence:
+    - url: https://neurovium.github.io/about/
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
+  - service: linkedin
+    account_name: nimadehghani
+    url: https://www.linkedin.com/in/nimadehghani/
+    evidence:
+    - url: https://neurovium.github.io/about/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
+  - service: x
+    account_name: neurovium
+    url: https://x.com/neurovium
+    evidence:
+    - url: https://neurovium.github.io/about/
+      evidence_kind: personal_site
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site, which is about his neuroscience research.
+  - service: bluesky
+    account_name: neurovium.bsky.social
+    url: https://bsky.app/profile/neurovium.bsky.social
+    evidence:
+    - url: https://neurovium.github.io/about/
+      evidence_kind: personal_site
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site, which is about his neuroscience research.
   education:
   - statement: >-
       PhD Computational Neuroscience, Complex Systems, Sorbonne Université (Pierre et Marie Curie, Paris
       VI) & Unité de Neurosciences Information et Complexité (UNIC), CNRS
   - statement: MD.
+  affiliations:
+  - sid:org/mit
   created: '2023-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/kaley-jenney
   name: Kaley Jenney
   slug: kaley-jenney
@@ -132,19 +230,50 @@ people:
   education:
   - statement: Ph.D. in Communication, UC Santa Barbara
   created: '2023-07-31'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/jong-hwan-lee
   name: Jong-Hwan Lee
   slug: jong-hwan-lee
+  url: http://bspl.korea.ac.kr
   orcid: ORCID:0000-0002-8902-6009
   email: jonghlee@mit.edu
   image: sid:image/people/jong-hwan-lee
+  accounts:
+  - service: google_scholar
+    account_name: jiT6fH0AAAAJ
+    url: https://scholar.google.com/citations?user=jiT6fH0AAAAJ
+    evidence:
+    - url: https://gablab.mit.edu/?p=6346
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Listed on his MIT Gabrieli Lab visiting-scientist profile.
+  - service: linkedin
+    account_name: jong-hwan-lee-28711179
+    url: https://www.linkedin.com/in/jong-hwan-lee-28711179/
+    evidence:
+    - url: https://gablab.mit.edu/?p=6346
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Listed on his MIT Gabrieli Lab visiting-scientist profile.
   education:
   - statement: Ph.D. in Electrical Engineering and Computer Science, KAIST, Korea
+  affiliations:
+  - sid:org/mit
+  - sid:org/korea-university
   created: '2023-08-17'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: Lab homepage on his Korea University faculty page and
+    the Gabrieli Lab profile.
 - id: sid:person/kabilar-gunalan
   name: Kabilar Gunalan
   slug: kabilar-gunalan
@@ -188,8 +317,10 @@ people:
   - statement: Ph.D. in Computer Science, University of Innsbruck
   - statement: M.Sc. in Computer Science, University of Tartu
   created: '2024-03-12'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/jordan-wilke
   name: Jordan Wilke
   slug: jordan-wilke
@@ -203,8 +334,10 @@ people:
   - statement: MEng in Computer Science and Engineering, MIT
   - statement: B.S. in Computer Science and Engineering and Brain and Cognitive Science, MIT
   created: '2024-05-20'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/suliman-sharif
   name: Suliman Sharif
   slug: suliman-sharif
@@ -226,18 +359,48 @@ people:
   - statement: MSc. Organic Chemistry, University of California, Riversde
   - statement: BSc. Biochemistry, University of Texas at Austin
   created: '2025-10-14'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/nader-nikbakht
   name: Nader Nikbakht
   slug: nader-nikbakht
+  url: https://nader.mit.edu/
   email: nikbakht@mit.edu
   image: sid:image/people/nader-nikbakht
+  accounts:
+  - service: github
+    account_name: nadernik
+    url: https://github.com/nadernik
+    evidence:
+    - url: https://nader.mit.edu/
+      evidence_kind: github_profile
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his own MIT personal site.
+  - service: linkedin
+    account_name: nadernik
+    url: https://www.linkedin.com/in/nadernik/
+    evidence:
+    - url: https://nader.mit.edu/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his own MIT personal site.
   education:
   - statement: Ph.D. in Computational and Systems Neuroscience, SISSA
+  affiliations:
+  - sid:org/mit
   created: '2025-10-29'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: Personal site on mit.edu states he is a research scientist
+    at the McGovern Institute, with PhD work at SISSA (matches input education).
 - id: sid:person/marta-da-rocha-diogo
   name: Marta da Rocha Diogo
   slug: marta-da-rocha-diogo
@@ -294,8 +457,10 @@ people:
   education:
   - statement: BS Chemistry, Duke University
   created: '2019-06-15'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/lucie-bierent
   name: Lucie Bierent
   slug: lucie-bierent
@@ -329,8 +494,10 @@ people:
   - statement: BS Biology, Penn State
   - statement: AM Digital Musics, Dartmouth College
   created: '2020-02-19'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/fabio-catania
   name: Fabio Catania
   slug: fabio-catania
@@ -355,8 +522,10 @@ people:
   - statement: M.S. in Computer Science and Engineering @ Politecnico di Milano, Italy
   - statement: Ph.D. in Information Technology @ Politecnico di Milano, Italy
   created: '2022-05-02'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/bruke-wossenseged
   name: Bruke Wossenseged
   slug: bruke-wossenseged
@@ -423,9 +592,13 @@ people:
     url: https://x.com/maedbhk
   education:
   - statement: Ph.D. in Cognitive Neuroscience, UC Berkeley
+  affiliations:
+  - sid:org/trinity-college-dublin
   created: '2022-08-01'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/aaron-kanzer
   name: Aaron Kanzer
   slug: aaron-kanzer
@@ -436,12 +609,25 @@ people:
   - service: github
     account_name: aaronkanzer
     url: https://github.com/aaronkanzer
+  - service: linkedin
+    account_name: aaron-kanzer
+    url: https://www.linkedin.com/in/aaron-kanzer/
+    evidence:
+    - url: https://aaronkanzer.github.io/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
   education:
   - statement: M.S in Computer Science, Northeastern University
   - statement: B.S. in Economics & Political Science, Northeastern University
+  affiliations:
+  - sid:org/scigantic-inc
   created: '2023-10-16'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/yassine-jamaa
   name: Yassine Jamaa
   slug: yassine-jamaa
@@ -455,8 +641,10 @@ people:
   - statement: M.S. Computational Neuroscience, EPFL
   - statement: B.S. in Life Science Engineering, EPFL
   created: '2024-12-19'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/veronika-moroz
   name: Veronika Moroz
   slug: veronika-moroz
@@ -467,8 +655,10 @@ people:
     account_name: Veronika271
     url: https://github.com/Veronika271
   created: '2025-02-04'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/harsha-gazula
   name: Harsha Gazula
   slug: harsha-gazula
@@ -480,8 +670,10 @@ people:
     account_name: harshagazula
     url: https://github.com/harshagazula
   created: '2023-05-12'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/alina-weinberger
   name: Alina Weinberger
   slug: alina-weinberger
@@ -499,17 +691,35 @@ people:
 - id: sid:person/chaitanya-kapoor
   name: Chaitanya Kapoor
   slug: chaitanya-kapoor
+  url: https://ckapoor7.github.io
   email: ckapoor@mit.edu
   image: sid:image/people/chaitanya-kapoor
   accounts:
   - service: github
     account_name: atomic-rooster
     url: https://github.com/atomic-rooster
+  - service: google_scholar
+    account_name: jE9EPsUAAAAJ
+    url: https://scholar.google.com/citations?user=jE9EPsUAAAAJ
+    evidence:
+    - url: https://ckapoor7.github.io
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
   education:
   - statement: B.E. in Electrical and Electronics Engineering, BITS Pilani
+  affiliations:
+  - sid:org/uc-san-diego
   created: '2024-01-16'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: CV on this site lists Visiting Student, Senseable Intelligence
+    Group, MIT, Jan-Jul 2024, advisor Satrajit Ghosh.
 - id: sid:person/daniel-m-low
   name: Daniel M. Low
   slug: daniel-m-low
@@ -533,9 +743,14 @@ people:
   education:
   - statement: MA Language & Communication Technologies, University of Groningen
   - statement: MS Cognitive Science, CIMeC, University of Trento
+  affiliations:
+  - sid:org/child-mind-institute
+  - sid:org/harvard-university
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/gasser-elbanna
   name: Gasser Elbanna
   slug: gasser-elbanna
@@ -556,12 +771,25 @@ people:
   - service: x
     account_name: gasser_elbanna
     url: https://x.com/gasser_elbanna
+  - service: bluesky
+    account_name: gelbanna.bsky.social
+    url: https://bsky.app/profile/gelbanna.bsky.social
+    evidence:
+    - url: https://gasserelbanna.github.io/
+      evidence_kind: personal_site
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his academic personal site as a professional contact.
   education:
   - statement: M.Sc. in Neuroscience and Neuroengineering, EPFL
   - statement: B.Sc. in Systems and Biomedical Engineering, Cairo University
+  affiliations:
+  - sid:org/harvard-university
   created: '2022-04-20'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/sabeen-lohawala
   name: Sabeen Lohawala
   slug: sabeen-lohawala
@@ -586,11 +814,23 @@ people:
   slug: ahmed-zain
   email: azain@mit.edu
   image: sid:image/people/ahmed-zain
+  accounts:
+  - service: linkedin
+    account_name: ahmedmozain
+    url: https://www.linkedin.com/in/ahmedmozain/
+    evidence:
+    - url: https://gablab.mit.edu/team/zain-ahmed/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his Gabrieli Lab MIT profile as Undergraduate Researcher.
   education:
   - statement: B.S. in Computer Science and Engineering, MIT
   created: '2023-09-11'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/agathe-tournant
   name: Agathe Tournant
   slug: agathe-tournant
@@ -600,11 +840,24 @@ people:
   - service: github
     account_name: agathetournant
     url: https://github.com/agathetournant
+  - service: linkedin
+    account_name: agathe-tournant-7b2894237
+    url: https://www.linkedin.com/in/agathe-tournant-7b2894237/
+    evidence:
+    - url: https://gablab.mit.edu/team/tournant-agathe-lisa-marie/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: >-
+        Listed on her MIT Gabrieli Lab visiting-student profile, which says she is doing her Master's
+        thesis at the Senseable Intelligence Group.
   education:
   - statement: B.S. in Physics, EPFL
   created: '2023-09-13'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/christopher-j-markiewicz
   name: Christopher J Markiewicz
   slug: christopher-j-markiewicz
@@ -617,9 +870,13 @@ people:
     url: https://github.com/effigies
   education:
   - statement: PhD Cognitive and Neural Systems, Boston University
+  affiliations:
+  - sid:org/stanford-university
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/alicia-zhang
   name: Alicia Zhang
   slug: alicia-zhang
@@ -675,13 +932,44 @@ people:
 - id: sid:person/edward-gaibor
   name: Edward Gaibor
   slug: edward-gaibor
+  url: https://edwardgaibor.me
   email: egaibor@mit.edu
   image: sid:image/people/edward-gaibor
+  accounts:
+  - service: github
+    account_name: gaiborjosue
+    url: https://github.com/gaiborjosue
+    evidence:
+    - url: https://edwardgaibor.me
+      evidence_kind: github_profile
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: >-
+        Linked from his site; GitHub profile links edwardgaibor.me and shows UMB CS Club membership and
+        a fork of mpsych/boostlet.
+  - service: linkedin
+    account_name: edwardgaibor
+    url: https://www.linkedin.com/in/edwardgaibor/
+    evidence:
+    - url: https://edwardgaibor.me
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his site.
   education:
   - statement: B. S in Computer Science @ UMass Boston
+  affiliations:
+  - sid:org/john-hancock-manulife
+  - sid:org/massachusetts-general-hospital
   created: '2023-07-14'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: Site lists research experience with the 'NoBrainer' Sensein
+    Group at MIT (links sensein.group) and a UMass Boston CS degree.
 - id: sid:person/kapish-potula
   name: Kapish Potula
   slug: kapish-potula
@@ -690,8 +978,10 @@ people:
   education:
   - statement: B.S. in Neuroscience, Georgia Institute of Technology
   created: '2023-05-05'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/sooyoung-ahn
   name: Sooyoung Ahn
   slug: sooyoung-ahn
@@ -740,11 +1030,22 @@ people:
   - service: x
     account_name: alishakodib
     url: https://x.com/alishakodib
+  - service: linkedin
+    account_name: alisha-k-7b3322129
+    url: https://www.linkedin.com/in/alisha-k-7b3322129/
+    evidence:
+    - url: https://gablab.mit.edu/team/kodibagkar-alisha/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her Gabrieli Lab MIT profile (Technical Associate in Satrajit Ghosh's group).
   education:
   - statement: B.S. and M.S.E., Biomedical Engineering, Johns Hopkins University
   created: '2022-04-21'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/zihao-wang
   name: Zihao Wang
   slug: zihao-wang
@@ -770,12 +1071,25 @@ people:
   slug: claudia-liauw
   email: cliauw@mit.edu
   image: sid:image/people/claudia-liauw
+  accounts:
+  - service: linkedin
+    account_name: claudialiauw
+    url: https://www.linkedin.com/in/claudialiauw/
+    evidence:
+    - url: https://www.linkedin.com/in/claudialiauw/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: >-
+        Already in the lab's own record for her (link stored in the education field); not re-verified
+        (LinkedIn not readable without sign-in). Moved from the education field to accounts.
   education:
   - statement: Currently Pursuing B.S. in Biological Sciences, Nanyang Technological University, Singapore
-  - statement: <a href="https://www.linkedin.com/in/claudialiauw/">LinkedIn</a>
   created: '2022-06-16'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/kenny-nguyen
   name: Kenny Nguyen
   slug: kenny-nguyen
@@ -784,20 +1098,45 @@ people:
   education:
   - statement: B.S., Neurobiology & Physiology, Purdue University
   - statement: M.Ed., Harvard Graduate School of Education
+  affiliations:
+  - sid:org/the-ohio-state-university-wexner-medical-center
   created: '2021-08-08'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/hoda-rajaei
   name: Hoda Rajaei
   slug: hoda-rajaei
   orcid: ORCID:0000-0002-0754-5586
   email: hodaraja@mit.edu
   image: sid:image/people/hoda-rajaei
+  accounts:
+  - service: linkedin
+    account_name: hoda-rajaei-05784839
+    url: https://www.linkedin.com/in/hoda-rajaei-05784839/
+    evidence:
+    - url: https://gablab.mit.edu/team/rajaei-hoda/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Listed on her MIT Gabrieli Lab research-scientist profile (FIU PhD 2018, ML for neuroinformatics).
+  - service: google_scholar
+    account_name: t4LK88UAAAAJ
+    url: https://scholar.google.com/citations?user=t4LK88UAAAAJ
+    evidence:
+    - url: https://gablab.mit.edu/team/rajaei-hoda/
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Listed on her MIT Gabrieli Lab research-scientist profile.
   education:
   - statement: PhD Florida International University
   created: '2019-07-15'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/megha-vemuri
   name: Megha Vemuri
   slug: megha-vemuri
@@ -810,11 +1149,14 @@ people:
   education:
   - statement: Currently Pursuing B.S. in Computation and Cognition, MIT
   created: '2022-06-15'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/rebecca-kleinberger
   name: Rebecca Kleinberger
   slug: rebecca-kleinberger
+  url: https://rebeccakleinberger.com
   orcid: ORCID:0000-0002-5667-5598
   email: rebklein@mit.edu
   image: sid:image/people/rebecca-kleinberger
@@ -822,9 +1164,18 @@ people:
   - statement: Meng Mechanical Engineering, ENSAM
   - statement: MRes Computer Graphics, UCL
   - statement: PhD, MIT Media Lab
+  affiliations:
+  - sid:org/northeastern-university
+  - sid:org/mit
   created: '2020-04-09'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: Listed as her personal website on her CV hosted on her
+    MIT Media Lab page.
 - id: sid:person/dhritiman-das
   name: Dhritiman Das
   slug: dhritiman-das
@@ -838,6 +1189,24 @@ people:
   - service: x
     account_name: dhritimandas_
     url: https://x.com/dhritimandas_
+  - service: google_scholar
+    account_name: mpptTvcAAAAJ
+    url: https://scholar.google.com/citations?user=mpptTvcAAAAJ
+    evidence:
+    - url: https://gablab.mit.edu/team/das-dhritiman/
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his Gabrieli Lab MIT postdoc profile.
+  - service: linkedin
+    account_name: dhritimandas25
+    url: https://www.linkedin.com/in/dhritimandas25/
+    evidence:
+    - url: https://gablab.mit.edu/team/das-dhritiman/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his Gabrieli Lab MIT postdoc profile.
   education:
   - statement: M.S, Biomedical Engineering, Arizona State University
   - statement: Ph.D. Computer Science, Technical University of Munich (TUM)
@@ -845,21 +1214,34 @@ people:
       Visiting Scientist at the <a href="http://campar.in.tum.de/Chair/ResearchIBBM">Image-Based Biomedical
       Modeling</a> group at TUM
   created: '2020-10-02'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/yingxing-feng
   name: YingXing Feng
   slug: yingxing-feng
   email: fengyx@mit.edu
   image: sid:image/people/yingxing-feng
+  accounts:
+  - service: linkedin
+    account_name: yxfeng
+    url: https://www.linkedin.com/in/yxfeng/
+    evidence:
+    - url: https://www.linkedin.com/in/yxfeng/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Existing lab record (the link is in the lab's own education field); not independently verified.
   education:
   - statement: Diploma in Microelectronic Engineering, INTI International College Penang
   - statement: BEng(Hons.) E&E Engineering, University of Bradford
   - statement: MSc. E&E Engineering, Universiti Teknologi PETRONAS
-  - statement: <a href="https://www.linkedin.com/in/yxfeng/">Connect here</a>
   created: '2022-04-15'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/aakanksha-rana
   name: Aakanksha Rana
   slug: aakanksha-rana
@@ -874,8 +1256,10 @@ people:
   - statement: M.S, Signal Processing, Telecom Paris(ENST)
   - statement: Ph.D., Computer Vision & Machine Learning, Telecom Paris(ENST)
   created: '2020-10-01'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/mathias-goncalves
   name: Mathias Goncalves
   slug: mathias-goncalves
@@ -888,9 +1272,13 @@ people:
     url: https://github.com/mgxd
   education:
   - statement: BA Biology, Boston University
+  affiliations:
+  - sid:org/stanford-university
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/sanu-ann-abraham
   name: Sanu Ann Abraham
   slug: sanu-ann-abraham
@@ -901,11 +1289,24 @@ people:
   - service: github
     account_name: sanuann
     url: https://github.com/sanuann
+  - service: linkedin
+    account_name: sanuann
+    url: https://www.linkedin.com/in/sanuann/
+    evidence:
+    - url: https://gablab.mit.edu/team/abraham-sanu-ann/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her Gabrieli Lab MIT profile (Technical Associate working on ReproNim).
   education:
   - statement: MS Electronics and Electrical Communication Engineering, IIT Kharagpur
+  affiliations:
+  - sid:org/flexxbotics-inc
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/frances-mulligan-they-them
   name: Frances Mulligan (They/Them)
   slug: frances-mulligan-they-them
@@ -918,13 +1319,59 @@ people:
 - id: sid:person/alice-bizeul
   name: Alice Bizeul
   slug: alice-bizeul
+  url: https://alicebizeul.github.io
   email: alice.bizeul@mit.edu
   image: sid:image/people/alice-bizeul
+  accounts:
+  - service: github
+    account_name: alicebizeul
+    url: https://github.com/alicebizeul
+    evidence:
+    - url: https://alicebizeul.github.io
+      evidence_kind: github_profile
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her personal site.
+  - service: google_scholar
+    account_name: 0YhW_0AAAAAJ
+    url: https://scholar.google.com/citations?user=0YhW_0AAAAAJ
+    evidence:
+    - url: https://alicebizeul.github.io
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her personal site.
+  - service: linkedin
+    account_name: alice-bizeul-538584151
+    url: https://www.linkedin.com/in/alice-bizeul-538584151/
+    evidence:
+    - url: https://alicebizeul.github.io
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her personal site.
+  - service: x
+    account_name: AliceBizeul
+    url: https://x.com/AliceBizeul
+    evidence:
+    - url: https://alicebizeul.github.io
+      evidence_kind: personal_site
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from her research personal site as a professional contact.
   education:
   - statement: BA Life Sciences Engineering, EPFL
+  affiliations:
+  - sid:org/apple
   created: '2020-02-19'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: Her site states she did her master's thesis in MIT's Senseable
+    Intelligence Group with Satrajit Ghosh on 3D brain GANs.
 - id: sid:person/kate-bentley
   name: Kate Bentley
   slug: kate-bentley
@@ -934,9 +1381,13 @@ people:
   - statement: PhD Boston University
   - statement: Clinical Fellow, MGH
   - statement: Recipient of the MIT-Philips Award for Clinicians
+  affiliations:
+  - sid:org/spring-health
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/aishah-ismail
   name: Aishah Ismail
   slug: aishah-ismail
@@ -947,17 +1398,19 @@ people:
   - statement: MS Allied Health Sciences; Biomedical Science, National University of Malaysia
   - statement: PhD Candidate, Biomedical Engineering, University Teknologi PETRONAS, Malaysia
   created: '2019-09-08'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/bhavya-kandimalla
   name: Bhavya Kandimalla
   slug: bhavya-kandimalla
   email: bkandimalla.wpi@gmail.com
   image: sid:image/people/bhavya-kandimalla
-  cv: https://www.linkedin.com/in/bhavya-kandimalla-a02248100
   education:
   - statement: BS Biology and Biotechnology, Worcester Polytechnic Institute
   - statement: MS Candidate Bioinformatics, Johns Hopkins University
+  cv: https://www.linkedin.com/in/bhavya-kandimalla-a02248100
   created: '2019-09-08'
   derived_from:
   - site-yaml-v1
@@ -978,25 +1431,67 @@ people:
   - service: bluesky
     account_name: sitek.bsky.social
     url: https://bsky.app/profile/sitek.bsky.social
+  - service: mastodon
+    account_name: sitek@fediscience.org
+    url: https://fediscience.org/@sitek
+    evidence:
+    - url: https://sitek.github.io/
+      evidence_kind: personal_site
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his academic site and CV; hosted on a science-focused Mastodon server.
   education:
   - statement: PhD, Speech and Hearing Biosciences and Technology, Harvard University
   - statement: BS Linguistics, University of California, Berkeley
+  affiliations:
+  - sid:org/northwestern-university
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/debanjan-ghosh
   name: Debanjan Ghosh
   slug: debanjan-ghosh
+  url: https://debanjanghosh.github.io
   email: dg513@mit.edu
   image: sid:image/people/debanjan-ghosh
+  accounts:
+  - service: github
+    account_name: debanjanghosh
+    url: https://github.com/debanjanghosh
+    evidence:
+    - url: https://debanjanghosh.github.io
+      evidence_kind: github_profile
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
+  - service: linkedin
+    account_name: debanjan-ghosh-188611ba
+    url: https://www.linkedin.com/in/debanjan-ghosh-188611ba/
+    evidence:
+    - url: https://debanjanghosh.github.io
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
   education:
   - statement: PhD Computer Science, Rutgers University
+  affiliations:
+  - sid:org/analog-devices
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: Site lists ETS, a postdoc at MIT Brain and Cognitive Sciences,
+    and PhD research on figurative language, matching lab records.
 - id: sid:person/wazeer-zulfikar
   name: Wazeer Zulfikar
   slug: wazeer-zulfikar
+  url: https://www.media.mit.edu/people/wazeer/overview/
   orcid: ORCID:0009-0008-7753-8817
   email: wazeer@mit.edu
   image: sid:image/people/wazeer-zulfikar
@@ -1006,9 +1501,17 @@ people:
     url: https://x.com/wazeerzulfikar
   education:
   - statement: BITS Pilani, Goa
+  affiliations:
+  - sid:org/mit
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
+  curation_notes:
+  - >-
+    Website added 2026-11-28 from web research: His MIT Media Lab profile page; BITS Pilani Goa education
+    matches the lab record.
 - id: sid:person/jakub-kaczmarzyk
   name: Jakub Kaczmarzyk
   slug: jakub-kaczmarzyk
@@ -1020,11 +1523,43 @@ people:
   - service: github
     account_name: kaczmarj
     url: https://github.com/kaczmarj
+  - service: google_scholar
+    account_name: 1QmdUeUAAAAJ
+    url: https://scholar.google.com/citations?user=1QmdUeUAAAAJ
+    evidence:
+    - url: https://kaczmarj.github.io/
+      evidence_kind: google_scholar
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his personal site.
+  - service: linkedin
+    account_name: kaczmarj
+    url: https://www.linkedin.com/in/kaczmarj/
+    evidence:
+    - url: https://koolab.cshl.edu/people/jakub_kaczmarzyk/
+      evidence_kind: linkedin
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Listed on his CSHL Koo Lab profile, which also gives his ORCID.
+  - service: x
+    account_name: JakubKaczmarzyk
+    url: https://x.com/JakubKaczmarzyk
+    evidence:
+    - url: https://kaczmarj.github.io/
+      evidence_kind: personal_site
+      retrieved_on: '2026-11-28'
+      confidence: high
+      note: Linked from his research-focused personal site and lab profile.
   education:
   - statement: BS Cognitive Science, Union College
+  affiliations:
+  - sid:org/stony-brook-university
+  - sid:org/cold-spring-harbor-laboratory
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/smruti-padhy
   name: Smruti Padhy
   slug: smruti-padhy
@@ -1033,9 +1568,13 @@ people:
   image: sid:image/people/smruti-padhy
   education:
   - statement: PhD Computer Science, Indian Institute of Technology
+  affiliations:
+  - sid:org/texas-advanced-computing-center-the-university-of-texas-at-austin
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/gregory-ciccarelli
   name: Gregory Ciccarelli
   slug: gregory-ciccarelli
@@ -1043,18 +1582,26 @@ people:
   image: sid:image/people/gregory-ciccarelli
   education:
   - statement: PhD Electrical Engineering and Computer Science, MIT
+  affiliations:
+  - sid:org/mit-lincoln-laboratory
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/yoel-sanchez-araujo
   name: Yoel Sanchez Araujo
   slug: yoel-sanchez-araujo
   orcid: ORCID:0009-0003-1237-3760
   email: ysa@mit.edu
   image: sid:image/people/yoel-sanchez-araujo
+  affiliations:
+  - sid:org/princeton-university
   created: '2019-01-27'
+  modified: '2026-11-28'
   derived_from:
   - site-yaml-v1
+  - web-research
 - id: sid:person/shilpa-chakravartula
   name: Shilpa Chakravartula
   slug: shilpa-chakravartula
@@ -1102,560 +1649,560 @@ people:
 - id: sid:person/rachel-reetzke
   name: Rachel Reetzke
   slug: rachel-reetzke
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/kennedy-krieger-institute-johns-hopkins
   created: '2026-05-12'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/rebecca-landa
   name: Rebecca Landa
   slug: rebecca-landa
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/kennedy-krieger-institute-johns-hopkins
   created: '2026-05-12'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/elizabeth-eiler
   name: Elizabeth Eiler
   slug: elizabeth-eiler
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/kennedy-krieger-institute-johns-hopkins
   created: '2026-05-12'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/arushi-singh
   name: Arushi Singh
   slug: arushi-singh
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/kennedy-krieger-institute-johns-hopkins
   created: '2026-05-12'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/jeremy-perrin
   name: Jeremy Perrin
   slug: jeremy-perrin
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/kennedy-krieger-institute-johns-hopkins
   created: '2026-05-12'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/vini-singh
   name: Vini Singh
   slug: vini-singh
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/kennedy-krieger-institute-johns-hopkins
   created: '2026-05-12'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/diego-a-pizzagalli
   name: Diego A. Pizzagalli
   slug: diego-a-pizzagalli
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mclean-hospital-harvard-medical-school
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/randy-p-auerbach
   name: Randy P. Auerbach
   slug: randy-p-auerbach
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/columbia-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/stefan-g-hofmann
   name: Stefan G. Hofmann
   slug: stefan-g-hofmann
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/philipps-universitat-marburg
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/aude-henin
   name: Aude Henin
   slug: aude-henin
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/massachusetts-general-hospital
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/clemens-c-c-bauer
   name: Clemens C. C. Bauer
   slug: clemens-c-c-bauer
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mit-mcgovern-northeastern
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/nicholas-a-hubbard
   name: Nicholas A. Hubbard
   slug: nicholas-a-hubbard
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-nebraska-lincoln
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/john-d-e-gabrieli
   name: John D. E. Gabrieli
   slug: john-d-e-gabrieli
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mit-mcgovern-institute
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/susan-whitfield-gabrieli
   name: Susan Whitfield-Gabrieli
   slug: susan-whitfield-gabrieli
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/northeastern-university-also-mit-mcgovern
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/polina-golland
   name: Polina Golland
   slug: polina-golland
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mit-csail
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/anastasia-yendiki
   name: Anastasia Yendiki
   slug: anastasia-yendiki
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mgh-martinos-center
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/viviana-siless
   name: Viviana Siless
   slug: viviana-siless
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mgh-martinos-center
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/xavier-guell
   name: Xavier Guell
   slug: xavier-guell
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mgh-martinos-center
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/david-n-kennedy
   name: David N. Kennedy
   slug: david-n-kennedy
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/umass-chan-medical-school
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/sohye-kim
   name: Sohye Kim
   slug: sohye-kim
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/umass-chan-medical-school
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/david-b-keator
   name: David B. Keator
   slug: david-b-keator
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/uc-irvine
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/yaroslav-o-halchenko
   name: Yaroslav O. Halchenko
   slug: yaroslav-o-halchenko
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/dartmouth-college
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/michael-hanke
   name: Michael Hanke
   slug: michael-hanke
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/forschungszentrum-julich
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/russell-a-poldrack
   name: Russell A. Poldrack
   slug: russell-a-poldrack
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/stanford-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/krzysztof-j-gorgolewski
   name: Krzysztof J. Gorgolewski
   slug: krzysztof-j-gorgolewski
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/anthropic-formerly-stanford-google
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/oscar-esteban
   name: Oscar Esteban
   slug: oscar-esteban
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-lausanne-formerly-stanford
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/ross-w-blair
   name: Ross W. Blair
   slug: ross-w-blair
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/stanford-squishymedia
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/jean-baptiste-poline
   name: Jean-Baptiste Poline
   slug: jean-baptiste-poline
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mcgill-university-mni
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/samir-das
   name: Samir Das
   slug: samir-das
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mcgill-university-mni
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/peer-herholz
   name: Peer Herholz
   slug: peer-herholz
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mni-mcgill
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/arno-klein
   name: Arno Klein
   slug: arno-klein
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/child-mind-institute
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/michael-p-milham
   name: Michael P. Milham
   slug: michael-p-milham
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/child-mind-institute
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/anisha-keshavan
   name: Anisha Keshavan
   slug: anisha-keshavan
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/child-mind-institute
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/gregory-kiar
   name: Gregory Kiar
   slug: gregory-kiar
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/child-mind-institute
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/r-cameron-craddock
   name: R. Cameron Craddock
   slug: r-cameron-craddock
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/meta
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/shoaib-mufti
   name: Shoaib Mufti
   slug: shoaib-mufti
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/allen-institute-for-brain-science
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/tyler-mollenkopf
   name: Tyler Mollenkopf
   slug: tyler-mollenkopf
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/allen-institute-for-brain-science
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/maryann-e-martone
   name: Maryann E. Martone
   slug: maryann-e-martone
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/uc-san-diego
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/jeffrey-s-grethe
   name: Jeffrey S. Grethe
   slug: jeffrey-s-grethe
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/uc-san-diego
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/gael-varoquaux
   name: Gaël Varoquaux
   slug: gael-varoquaux
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/inria-saclay
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/camille-maumet
   name: Camille Maumet
   slug: camille-maumet
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/inria-rennes
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/tibor-auer
   name: Tibor Auer
   slug: tibor-auer
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-surrey
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/tal-yarkoni
   name: Tal Yarkoni
   slug: tal-yarkoni
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/google-x-formerly-ut-austin
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/alejandro-de-la-vega
   name: Alejandro de la Vega
   slug: alejandro-de-la-vega
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/ut-austin
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/taylor-salo
   name: Taylor Salo
   slug: taylor-salo
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-pennsylvania-formerly-iowa
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/robert-oostenveld
   name: Robert Oostenveld
   slug: robert-oostenveld
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/donders-institute
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/ariel-rokem
   name: Ariel Rokem
   slug: ariel-rokem
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-washington
   created: '2022-03-19'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/chris-rorden
   name: Chris Rorden
   slug: chris-rorden
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-south-carolina
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/guillaume-flandin
   name: Guillaume Flandin
   slug: guillaume-flandin
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/ucl-fil
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/thomas-e-nichols
   name: Thomas E. Nichols
   slug: thomas-e-nichols
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-oxford
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/ola-ozernov-palchik
   name: Ola Ozernov-Palchik
   slug: ola-ozernov-palchik
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/boston-university-wheelock
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/tyler-k-perrachione
   name: Tyler K. Perrachione
   slug: tyler-k-perrachione
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/boston-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/phillip-c-song
   name: Phillip C. Song
   slug: phillip-c-song
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/massachusetts-eye-ear-harvard
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/matthew-k-nock
   name: Matthew K. Nock
   slug: matthew-k-nock
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/harvard-university
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/walter-dempsey
   name: Walter Dempsey
   slug: walter-dempsey
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-michigan
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/kelly-zuromski
   name: Kelly Zuromski
   slug: kelly-zuromski
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/harvard-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/daniel-kessler
   name: Daniel Kessler
   slug: daniel-kessler
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/university-of-michigan
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/john-torous
   name: John Torous
   slug: john-torous
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/beth-israel-deaconess-harvard
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/guillermo-cecchi
   name: Guillermo Cecchi
   slug: guillermo-cecchi
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/ibm-research
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/laurie-rumker
   name: Laurie Rumker
   slug: laurie-rumker
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/tbd
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/tanya-talkar
   name: Tanya Talkar
   slug: tanya-talkar
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mit-lincoln-laboratory
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/georg-langs
   name: Georg Langs
   slug: georg-langs
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/medical-university-of-vienna
   created: '2019-01-27'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/karl-heinz-nenning
   name: Karl-Heinz Nenning
   slug: karl-heinz-nenning
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/medical-university-of-vienna
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/mert-r-sabuncu
   name: Mert R. Sabuncu
   slug: mert-r-sabuncu
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/cornell-university
   created: '2026-05-26'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/frank-h-guenther
   name: Frank H. Guenther
   slug: frank-h-guenther
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/boston-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/jason-a-tourville
   name: Jason A. Tourville
   slug: jason-a-tourville
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/boston-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/alfonso-nieto-castanon
   name: Alfonso Nieto-Castañón
   slug: alfonso-nieto-castanon
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/boston-university
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/shanqing-cai
   name: Shanqing Cai
   slug: shanqing-cai
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/google-formerly-bu
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/joseph-s-perkell
   name: Joseph S. Perkell
   slug: joseph-s-perkell
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/mit-emeritus
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1
 - id: sid:person/christina-triantafyllou
   name: Christina Triantafyllou
   slug: christina-triantafyllou
-  derived_from:
-  - site-yaml-v1
   affiliations:
   - sid:org/siemens-healthineers-formerly-mit
   created: '2026-05-11'
+  derived_from:
+  - site-yaml-v1

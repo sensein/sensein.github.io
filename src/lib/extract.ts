@@ -283,6 +283,7 @@ export function siteData(kg: KnowledgeGraph): SiteData {
   const NOW_RANK = ["employment", "postdoc", "fellowship", "visiting", "graduate_study", "internship", "undergraduate_study"];
   const plain = (h: string | undefined) => (h ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
   const yr = (d: unknown) => str(d)?.slice(0, 4);
+  const BUILD_YEAR = new Date().getFullYear();
   function span(start?: string, end?: string, current?: boolean): string | undefined {
     if (start && end) return start === end ? start : `${start}–${end}`;
     if (start) return current ? `since ${start}` : start;
@@ -298,7 +299,15 @@ export function siteData(kg: KnowledgeGraph): SiteData {
       const current = lit(pos.is_current) === true;
       const s0 = yr(pos.start_date);
       const e0 = yr(pos.end_date);
-      steps.push({ text: positionText(pos), when: span(s0, e0, current), current, sort: current ? "9999" : (e0 ?? s0 ?? "0000") });
+      // A position that starts after the site was built (an announced move)
+      // reads "from <year>" and sorts above the current ones.
+      const upcoming = !current && !e0 && !!s0 && Number(s0) > BUILD_YEAR;
+      steps.push({
+        text: positionText(pos),
+        when: upcoming ? `from ${s0}` : span(s0, e0, current),
+        current,
+        sort: upcoming ? "99999" : current ? "9999" : (e0 ?? s0 ?? "0000"),
+      });
     }
     for (const ms of kg.ofType(T.Membership)) {
       if (ms.member !== person.id || ms.organization !== LAB) continue;

@@ -1,4 +1,4 @@
-# Organizations: the lab, its host institutions, funders and collaborators' institutions.
+# Organizations: the lab, its host institutions, funders, collaborators' and alumni's institutions.
 # Schema: schema/sensein.yaml. Build: python3 scripts/kg/build.py
 
 organizations:
@@ -8,6 +8,7 @@ organizations:
   - MIT
   organization_type: university
   url: https://www.mit.edu/
+  location: sid:place/cambridge-us
 - id: sid:org/mcgovern-institute
   name: McGovern Institute for Brain Research
   alternate_names:
@@ -40,6 +41,7 @@ organizations:
   - NIMH
   organization_type: funder
   parent_organization: sid:org/nih
+  location: sid:place/bethesda-us
 - id: sid:org/ninds
   name: National Institute of Neurological Disorders and Stroke
   alternate_names:
@@ -102,6 +104,8 @@ organizations:
   name: Philipps-Universität Marburg
 - id: sid:org/massachusetts-general-hospital
   name: Massachusetts General Hospital
+  location: sid:place/boston-us
+  url: https://www.massgeneral.org/
 - id: sid:org/mit-mcgovern-northeastern
   name: MIT McGovern / Northeastern
 - id: sid:org/university-of-nebraska-lincoln
@@ -120,10 +124,12 @@ organizations:
   name: UC Irvine
 - id: sid:org/dartmouth-college
   name: Dartmouth College
+  location: sid:place/hanover-us
 - id: sid:org/forschungszentrum-julich
   name: Forschungszentrum Jülich
 - id: sid:org/stanford-university
   name: Stanford University
+  location: sid:place/stanford-us
 - id: sid:org/anthropic-formerly-stanford-google
   name: Anthropic (formerly Stanford / Google)
 - id: sid:org/university-of-lausanne-formerly-stanford
@@ -136,12 +142,18 @@ organizations:
   name: MNI / McGill
 - id: sid:org/child-mind-institute
   name: Child Mind Institute
+  location: sid:place/new-york-us
 - id: sid:org/meta
   name: Meta
 - id: sid:org/allen-institute-for-brain-science
   name: Allen Institute for Brain Science
 - id: sid:org/uc-san-diego
-  name: UC San Diego
+  name: University of California, San Diego
+  location: sid:place/la-jolla-us
+  url: https://ucsd.edu
+  alternate_names:
+  - UC San Diego
+  organization_type: university
 - id: sid:org/inria-saclay
   name: Inria Saclay
 - id: sid:org/inria-rennes
@@ -168,10 +180,12 @@ organizations:
   name: Boston University / Wheelock
 - id: sid:org/boston-university
   name: Boston University
+  location: sid:place/boston-us
 - id: sid:org/massachusetts-eye-ear-harvard
   name: Massachusetts Eye & Ear / Harvard
 - id: sid:org/harvard-university
   name: Harvard University
+  location: sid:place/cambridge-us
 - id: sid:org/university-of-michigan
   name: University of Michigan
 - id: sid:org/beth-israel-deaconess-harvard
@@ -182,6 +196,7 @@ organizations:
   name: TBD
 - id: sid:org/mit-lincoln-laboratory
   name: MIT Lincoln Laboratory
+  location: sid:place/lexington-us
 - id: sid:org/medical-university-of-vienna
   name: Medical University of Vienna
 - id: sid:org/cornell-university
@@ -192,3 +207,740 @@ organizations:
   name: MIT (emeritus)
 - id: sid:org/siemens-healthineers-formerly-mit
   name: Siemens Healthineers (formerly MIT)
+- id: sid:org/harvard-medical-school
+  name: Harvard Medical School
+  organization_type: university
+  url: https://hms.harvard.edu
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/harvard-university
+- id: sid:org/national-university-of-singapore
+  name: National University of Singapore
+  organization_type: university
+  url: https://nus.edu.sg
+  location: sid:place/singapore-sg
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/reach-every-reader
+  name: Reach Every Reader
+  organization_type: institute
+  url: https://reacheveryreader.gse.harvard.edu/
+  location: sid:place/cambridge-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/vanderbilt-university
+  name: Vanderbilt University
+  organization_type: university
+  url: https://www.vanderbilt.edu
+  location: sid:place/nashville-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-california-santa-barbara
+  name: University of California, Santa Barbara
+  organization_type: university
+  url: https://www.ucsb.edu
+  location: sid:place/santa-barbara-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/fudan-university
+  name: Fudan University
+  organization_type: university
+  url: https://www.fudan.edu.cn
+  location: sid:place/shanghai-cn
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/wuhan-university
+  name: Wuhan University
+  organization_type: university
+  url: https://www.whu.edu.cn
+  location: sid:place/wuhan-cn
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/ecole-polytechnique-federale-de-lausanne-epfl
+  name: École Polytechnique Fédérale de Lausanne (EPFL)
+  organization_type: university
+  url: https://www.epfl.ch
+  location: sid:place/lausanne-ch
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/salk-institute-for-biological-studies
+  name: Salk Institute for Biological Studies
+  organization_type: institute
+  url: https://www.salk.edu
+  location: sid:place/la-jolla-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/birla-institute-of-technology-and-science-pilani
+  name: Birla Institute of Technology and Science, Pilani
+  organization_type: university
+  url: https://www.bits-pilani.ac.in
+  location: sid:place/pilani-in
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-pennsylvania
+  name: University of Pennsylvania
+  organization_type: university
+  url: https://www.upenn.edu
+  location: sid:place/philadelphia-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/johns-hopkins-university
+  name: Johns Hopkins University
+  organization_type: university
+  url: https://www.jhu.edu
+  location: sid:place/baltimore-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/the-ohio-state-university-wexner-medical-center
+  name: The Ohio State University Wexner Medical Center
+  organization_type: hospital
+  url: https://wexnermedical.osu.edu
+  location: sid:place/columbus-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-vermont
+  name: University of Vermont
+  organization_type: university
+  url: https://www.uvm.edu
+  location: sid:place/burlington-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/technical-university-of-munich
+  name: Technical University of Munich
+  organization_type: university
+  url: https://www.tum.de
+  location: sid:place/munich-de
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/arizona-state-university
+  name: Arizona State University
+  organization_type: university
+  url: https://www.asu.edu
+  location: sid:place/tempe-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/manipal-university
+  name: Manipal University
+  organization_type: university
+  url: https://manipal.edu
+  location: sid:place/manipal-in
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/flexxbotics-inc
+  name: Flexxbotics Inc.
+  organization_type: company
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/indian-institute-of-technology-kharagpur
+  name: Indian Institute of Technology Kharagpur
+  organization_type: university
+  url: https://www.iitkgp.ac.in
+  location: sid:place/kharagpur-in
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/universiti-teknologi-petronas
+  name: Universiti Teknologi PETRONAS
+  organization_type: university
+  url: https://www.utp.edu.my
+  location: sid:place/seri-iskandar-my
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/google-deepmind
+  name: Google DeepMind
+  organization_type: company
+  url: https://deepmind.google
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/samsung
+  name: Samsung
+  organization_type: company
+  url: https://www.samsung.com
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/princeton-university
+  name: Princeton University
+  organization_type: university
+  url: https://www.princeton.edu
+  location: sid:place/princeton-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/allen-discovery-center-at-tufts-university
+  name: Allen Discovery Center at Tufts University
+  organization_type: institute
+  url: https://allencenter.tufts.edu
+  location: sid:place/medford-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/wyss-institute-for-biologically-inspired-engineering-harvard-university
+  name: Wyss Institute for Biologically Inspired Engineering, Harvard University
+  organization_type: institute
+  url: https://wyss.harvard.edu
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/harvard-university
+- id: sid:org/new-england-complex-systems-institute
+  name: New England Complex Systems Institute
+  organization_type: institute
+  url: https://necsi.edu
+  location: sid:place/cambridge-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/sorbonne-universite-unic-cnrs
+  name: Sorbonne Université / UNIC-CNRS
+  organization_type: university
+  url: https://www.sorbonne-universite.fr
+  location: sid:place/paris-fr
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/korea-university
+  name: Korea University
+  organization_type: university
+  url: https://www.korea.edu
+  location: sid:place/seoul-kr
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/brigham-and-women-s-hospital-harvard-medical-school
+  name: Brigham and Women's Hospital / Harvard Medical School
+  organization_type: hospital
+  url: https://www.brighamandwomens.org
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/korea-advanced-institute-of-science-and-technology-kaist
+  name: Korea Advanced Institute of Science and Technology (KAIST)
+  organization_type: institute
+  url: https://www.kaist.ac.kr
+  location: sid:place/daejeon-kr
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/yonsei-university
+  name: Yonsei University
+  organization_type: university
+  url: https://www.yonsei.ac.kr
+  location: sid:place/seoul-kr
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-maryland-baltimore
+  name: University of Maryland, Baltimore
+  organization_type: university
+  url: https://www.umaryland.edu
+  location: sid:place/baltimore-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/abington-neurological-associates
+  name: Abington Neurological Associates
+  organization_type: hospital
+  location: sid:place/willow-grove-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/the-pennsylvania-state-university
+  name: The Pennsylvania State University
+  organization_type: university
+  url: https://www.psu.edu
+  location: sid:place/university-park-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/harvard-t-h-chan-school-of-public-health-harvard-university
+  name: Harvard T.H. Chan School of Public Health
+  organization_type: university
+  url: https://www.hsph.harvard.edu
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/harvard-university
+- id: sid:org/university-of-groningen
+  name: University of Groningen
+  organization_type: university
+  url: https://www.rug.nl
+  location: sid:place/groningen-nl
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-trento
+  name: University of Trento
+  organization_type: university
+  url: https://www.unitn.it
+  location: sid:place/trento-it
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-buenos-aires
+  name: University of Buenos Aires
+  organization_type: university
+  url: https://www.uba.ar
+  location: sid:place/buenos-aires-ar
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/eth-zurich
+  name: ETH Zurich
+  organization_type: university
+  url: https://ethz.ch
+  location: sid:place/zurich-ch
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/florida-international-university
+  name: Florida International University
+  organization_type: university
+  url: https://www.fiu.edu
+  location: sid:place/miami-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/shiraz-university
+  name: Shiraz University
+  organization_type: university
+  url: https://shirazu.ac.ir
+  location: sid:place/shiraz-ir
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/shahid-bahonar-university-of-kerman
+  name: Shahid Bahonar University of Kerman
+  organization_type: university
+  url: https://uk.ac.ir
+  location: sid:place/kerman-ir
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/stony-brook-university
+  name: Stony Brook University
+  organization_type: university
+  url: https://www.stonybrook.edu
+  location: sid:place/stony-brook-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/cold-spring-harbor-laboratory
+  name: Cold Spring Harbor Laboratory
+  organization_type: institute
+  url: https://www.cshl.edu
+  location: sid:place/cold-spring-harbor-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-warsaw
+  name: University of Warsaw
+  organization_type: university
+  url: https://en.uw.edu.pl/
+  location: sid:place/warsaw-pl
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/international-school-for-advanced-studies-sissa
+  name: International School for Advanced Studies (SISSA)
+  organization_type: university
+  url: https://www.sissa.it/
+  location: sid:place/trieste-it
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/politecnico-di-milano
+  name: Politecnico di Milano
+  organization_type: university
+  url: https://www.polimi.it/
+  location: sid:place/milan-it
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/western-university
+  name: Western University
+  organization_type: university
+  url: https://www.uwo.ca/
+  location: sid:place/london-ca
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-california-berkeley
+  name: University of California, Berkeley
+  organization_type: university
+  url: https://www.berkeley.edu/
+  location: sid:place/berkeley-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/mit-science-policy-review
+  name: MIT Science Policy Review
+  organization_type: institute
+  location: sid:place/cambridge-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/mit
+- id: sid:org/trinity-college-dublin
+  name: Trinity College Dublin
+  organization_type: university
+  url: https://www.tcd.ie/
+  location: sid:place/dublin-ie
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/cairo-university
+  name: Cairo University
+  organization_type: university
+  url: https://cu.edu.eg/
+  location: sid:place/giza-eg
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/logitech
+  name: Logitech
+  organization_type: company
+  url: https://www.logitech.com/
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/idiap-research-institute
+  name: Idiap Research Institute
+  organization_type: institute
+  url: https://www.idiap.ch/
+  location: sid:place/martigny-ch
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/bose
+  name: Bose
+  organization_type: company
+  url: https://www.bose.com/
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-tulsa
+  name: University of Tulsa
+  organization_type: university
+  url: https://utulsa.edu/
+  location: sid:place/tulsa-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/laureate-institute-for-brain-research
+  name: Laureate Institute for Brain Research
+  organization_type: institute
+  url: https://www.laureateinstitute.org/
+  location: sid:place/tulsa-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/national-brain-research-centre
+  name: National Brain Research Centre
+  organization_type: institute
+  url: https://www.nbrc.ac.in/
+  location: sid:place/gurugram-in
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/telecom-paris-telecom-paristech
+  name: Télécom Paris (Telecom ParisTech)
+  organization_type: university
+  url: https://www.telecom-paris.fr/
+  location: sid:place/paris-fr
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/johnson-johnson
+  name: Johnson & Johnson
+  organization_type: company
+  url: https://www.jnj.com/
+  location: sid:place/us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/amazon-science
+  name: Amazon Science
+  organization_type: company
+  url: https://www.amazon.science/
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/apple
+  name: Apple
+  organization_type: company
+  url: https://machinelearning.apple.com/
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/san-francisco-va-medical-center-ncire
+  name: San Francisco VA Medical Center / NCIRE
+  organization_type: hospital
+  url: https://www.ncire.org/
+  location: sid:place/san-francisco-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/baylor-college-of-medicine
+  name: Baylor College of Medicine
+  organization_type: university
+  url: https://www.bcm.edu/
+  location: sid:place/houston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-pittsburgh
+  name: University of Pittsburgh
+  organization_type: university
+  url: https://www.pitt.edu/
+  location: sid:place/pittsburgh-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/northwestern-university
+  name: Northwestern University
+  organization_type: university
+  url: https://www.northwestern.edu/
+  location: sid:place/evanston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/the-university-of-texas-at-dallas
+  name: The University of Texas at Dallas
+  organization_type: university
+  url: https://www.utdallas.edu/
+  location: sid:place/dallas-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/indian-institute-of-technology-guwahati
+  name: Indian Institute of Technology Guwahati
+  organization_type: university
+  url: https://www.iitg.ac.in/
+  location: sid:place/guwahati-in
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/indian-institute-of-technology-delhi
+  name: Indian Institute of Technology Delhi
+  organization_type: university
+  url: https://home.iitd.ac.in/
+  location: sid:place/new-delhi-in
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-illinois-urbana-champaign
+  name: University of Illinois Urbana-Champaign
+  organization_type: university
+  url: https://illinois.edu/
+  location: sid:place/urbana-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/texas-advanced-computing-center-the-university-of-texas-at-austin
+  name: Texas Advanced Computing Center, The University of Texas at Austin
+  organization_type: institute
+  url: https://tacc.utexas.edu/
+  location: sid:place/austin-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/ut-austin
+- id: sid:org/cair-nepal
+  name: CAIR-Nepal
+  organization_type: institute
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-innsbruck
+  name: University of Innsbruck
+  organization_type: university
+  url: https://www.uibk.ac.at/
+  location: sid:place/innsbruck-at
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/harvard-mit-program-in-health-sciences-and-technology
+  name: Harvard-MIT Program in Health Sciences and Technology
+  organization_type: university
+  url: https://hst.mit.edu/
+  location: sid:place/cambridge-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/mit
+- id: sid:org/harvard-college
+  name: Harvard College
+  organization_type: university
+  url: https://college.harvard.edu/
+  location: sid:place/cambridge-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+  parent_organization: sid:org/harvard-university
+- id: sid:org/scigantic-inc
+  name: Scigantic, Inc.
+  organization_type: company
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/generate-biomedicines
+  name: Generate:Biomedicines
+  organization_type: company
+  url: https://generatebiomedicines.com/
+  location: sid:place/us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/broad-institute-of-mit-and-harvard
+  name: Broad Institute of MIT and Harvard
+  organization_type: institute
+  url: https://www.broadinstitute.org/
+  location: sid:place/cambridge-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/pathai
+  name: PathAI
+  organization_type: company
+  url: https://www.pathai.com/
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/northeastern-university
+  name: Northeastern University
+  organization_type: university
+  url: https://www.northeastern.edu/
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/massachusetts-bay-transportation-authority
+  name: Massachusetts Bay Transportation Authority
+  organization_type: other
+  url: https://www.mbta.com/
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/john-hancock-manulife
+  name: John Hancock (Manulife)
+  organization_type: company
+  url: https://www.johnhancock.com/
+  location: sid:place/us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-of-massachusetts-boston
+  name: University of Massachusetts Boston
+  organization_type: university
+  url: https://www.umb.edu/
+  location: sid:place/boston-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/harman-international
+  name: HARMAN International
+  organization_type: company
+  url: https://www.harman.com/
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/microsoft-research
+  name: Microsoft Research
+  organization_type: company
+  url: https://www.microsoft.com/en-us/research/
+  location: sid:place/cambridge-gb
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-college-london
+  name: University College London
+  organization_type: university
+  url: https://www.ucl.ac.uk/
+  location: sid:place/london-gb
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/arts-et-metiers-paristech-ensam
+  name: Arts et Métiers ParisTech (ENSAM)
+  organization_type: university
+  url: https://artsetmetiers.fr/
+  location: sid:place/paris-fr
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/spring-health
+  name: Spring Health
+  organization_type: company
+  url: https://www.springhealth.com/
+  location: sid:place/new-york-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/analog-devices
+  name: Analog Devices
+  organization_type: company
+  url: https://www.analog.com/
+  location: sid:place/us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/educational-testing-service
+  name: Educational Testing Service
+  organization_type: company
+  url: https://www.ets.org/
+  location: sid:place/us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/rutgers-university
+  name: Rutgers University
+  organization_type: university
+  url: https://www.rutgers.edu/
+  location: sid:place/us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/thomson-reuters
+  name: Thomson Reuters
+  organization_type: company
+  url: https://www.thomsonreuters.com/
+  location: sid:place/new-york-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
+- id: sid:org/university-at-buffalo
+  name: University at Buffalo
+  organization_type: university
+  url: https://www.buffalo.edu/
+  location: sid:place/buffalo-us
+  created: '2026-11-28'
+  derived_from:
+  - web-research
