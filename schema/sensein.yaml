@@ -1,7 +1,7 @@
 id: https://w3id.org/sensein/website-schema
 name: sensein-website
 title: Senseable Intelligence Group knowledge graph schema
-version: 2.0.0
+version: 2.1.0
 description: >-
   LinkML schema for the Senseable Intelligence Group knowledge graph: the
   people, organizations, memberships, projects, grants, publications, images,
@@ -129,6 +129,9 @@ classes:
       - topic_schemes
       - news
       - pages
+      - places
+      - positions
+      - repositories
     slot_usage:
       projects:
         inlined_as_list: true
@@ -243,6 +246,7 @@ classes:
       - alternate_names
       - organization_type
       - parent_organization
+      - location
       - image
 
   OnlineAccount:
@@ -256,6 +260,7 @@ classes:
       - service
       - account_name
       - url
+      - evidence
     slot_usage:
       service:
         required: true
@@ -330,6 +335,109 @@ classes:
         required: true
 
   # ---- Projects and funding ------------------------------------------------------
+  Position:
+    is_a: Record
+    description: >-
+      A time-bounded role of a person at any organization, inside or outside
+      the lab: a degree programme, a job, a postdoc, a visit. A person's
+      career path is their Positions together with their lab Memberships and
+      EducationalCredentials, ordered by date. Each Position names the
+      sources it was read from (evidence), so a curator can re-check it and
+      a merged graph can tell which source asserted what.
+    class_uri: sensein:Position
+    close_mappings:
+      - schema:OrganizationRole
+      - org:Membership
+      - vivo:Position
+    slots:
+      - member
+      - organization
+      - department
+      - role_title
+      - position_type
+      - start_date
+      - end_date
+      - is_current
+      - evidence
+    slot_usage:
+      member:
+        required: true
+        description: The person who holds the position.
+      organization:
+        required: true
+        description: The organization the position is at.
+      position_type:
+        required: true
+      evidence:
+        required: true
+
+  Evidence:
+    description: >-
+      Where a fact was read: the source page, what kind of source it is, the
+      date the source reflects, when a curator read it and how sure they are
+      that it concerns this person. Attached to Positions and OnlineAccounts.
+    class_uri: sensein:Evidence
+    close_mappings:
+      - prov:Entity
+      - schema:CreativeWork
+    slots:
+      - url
+      - evidence_kind
+      - source_date
+      - retrieved_on
+      - confidence
+      - note
+    slot_usage:
+      url:
+        required: true
+        description: The source page.
+      evidence_kind:
+        required: true
+      retrieved_on:
+        required: true
+
+  Place:
+    is_a: Record
+    description: >-
+      A city or region that organizations are located in, so the graph can
+      answer where people went, not only to which institution.
+    class_uri: schema:Place
+    exact_mappings:
+      - schema:Place
+    close_mappings:
+      - dcterms:Location
+    slots:
+      - name
+      - address_locality
+      - address_region
+      - address_country
+      - same_as
+    slot_usage:
+      name:
+        required: true
+      address_country:
+        required: true
+
+  SoftwareRepository:
+    is_a: Record
+    description: >-
+      A source-code repository that the lab or its members maintain or that a
+      publication points to, tied to the projects and publications it serves.
+    class_uri: schema:SoftwareSourceCode
+    exact_mappings:
+      - schema:SoftwareSourceCode
+    slots:
+      - name
+      - url
+      - maintainers
+      - projects
+      - referenced_by
+    slot_usage:
+      name:
+        required: true
+      url:
+        required: true
+
   Project:
     is_a: Record
     description: >-
@@ -1364,6 +1472,89 @@ slots:
     range: Topic
     slot_uri: schema:mentions
 
+  # ---- Career paths, evidence and places -------------------------------------------
+  department:
+    description: Department, school or unit within the organization, as the source names it.
+    slot_uri: sensein:department
+    close_mappings:
+      - vivo:relates
+
+  position_type:
+    description: Kind of position.
+    range: PositionType
+    slot_uri: sensein:positionType
+    close_mappings:
+      - schema:roleName
+
+  is_current:
+    description: True when the latest evidence shows the person still holds the position.
+    range: boolean
+    slot_uri: sensein:isCurrent
+
+  evidence:
+    description: Sources the fact was read from.
+    multivalued: true
+    range: Evidence
+    inlined_as_list: true
+    slot_uri: sensein:evidence
+    close_mappings:
+      - prov:wasDerivedFrom
+      - dcterms:source
+
+  evidence_kind:
+    description: Kind of source.
+    range: EvidenceKind
+    slot_uri: dcterms:type
+
+  source_date:
+    description: >-
+      Date the source reflects, such as a paper's publication date or a
+      profile's last update. Absent when the source carries no date.
+    range: PartialDate
+    slot_uri: dcterms:date
+
+  retrieved_on:
+    description: Date a curator read the source.
+    range: PartialDate
+    slot_uri: sensein:retrievedOn
+    close_mappings:
+      - prov:atTime
+
+  confidence:
+    description: How sure the curator is that the source concerns this person.
+    range: Confidence
+    slot_uri: sensein:confidence
+
+  location:
+    description: Place the organization is located in.
+    range: Place
+    slot_uri: schema:location
+
+  address_locality:
+    description: City or town.
+    slot_uri: schema:addressLocality
+
+  address_region:
+    description: State, province or region.
+    slot_uri: schema:addressRegion
+
+  address_country:
+    description: Country as an ISO 3166-1 alpha-2 code.
+    slot_uri: schema:addressCountry
+    pattern: "^[A-Z]{2}$"
+
+  maintainers:
+    description: People or organizations that maintain the repository.
+    multivalued: true
+    range: Agent
+    slot_uri: schema:maintainer
+
+  referenced_by:
+    description: Publications that point to the repository.
+    multivalued: true
+    range: Publication
+    slot_uri: dcterms:isReferencedBy
+
   # ---- Collections on the container -----------------------------------------------
   organizations:
     multivalued: true
@@ -1413,6 +1604,22 @@ slots:
   pages:
     multivalued: true
     range: WebPageContent
+    inlined_as_list: true
+    slot_uri: schema:hasPart
+
+  places:
+    multivalued: true
+    range: Place
+    inlined_as_list: true
+    slot_uri: schema:hasPart
+  positions:
+    multivalued: true
+    range: Position
+    inlined_as_list: true
+    slot_uri: schema:hasPart
+  repositories:
+    multivalued: true
+    range: SoftwareRepository
     inlined_as_list: true
     slot_uri: schema:hasPart
 
@@ -1557,6 +1764,59 @@ enums:
         description: The lab's periodic sweep of preprint servers.
       site-yaml-v1:
         description: The site's YAML data files before the move to the knowledge graph.
+      web-research:
+        description: >-
+          A curator's search of public web pages (personal sites, institutional
+          directories, ORCID, GitHub, Google Scholar, paper affiliations). The
+          pages are listed in the evidence of each fact.
+
+  PositionType:
+    description: Kinds of position on a career path.
+    permissible_values:
+      employment:
+        description: A job, including faculty and staff appointments.
+      postdoc:
+        description: A postdoctoral appointment or fellowship.
+      graduate_study:
+        description: A PhD, MD, MD-PhD, master's or MEng programme.
+      undergraduate_study:
+        description: An undergraduate programme.
+      visiting:
+        description: A visiting appointment at another institution.
+      fellowship:
+        description: A named fellowship that is not a postdoc.
+      internship:
+        description: An internship.
+
+  EvidenceKind:
+    description: Kinds of source a fact can be read from.
+    permissible_values:
+      lab_record:
+        description: The lab's own records.
+      personal_site:
+        description: The person's own website.
+      institutional_page:
+        description: A profile or directory page of the institution.
+      orcid:
+        description: The person's ORCID record.
+      linkedin:
+        description: The person's LinkedIn profile.
+      github_profile:
+        description: The person's GitHub profile.
+      google_scholar:
+        description: The person's Google Scholar profile.
+      publication_affiliation:
+        description: The person's affiliation on a publication.
+      news:
+        description: A news item or announcement.
+
+  Confidence:
+    description: How sure a curator is that a source concerns the person.
+    permissible_values:
+      high:
+        description: The source ties itself to the person unambiguously (links to a known account, names the lab, matches their record).
+      medium:
+        description: The source matches name and field but nothing ties it to the person beyond that.
 
   AccountService:
     description: Online services that profiles live on.
@@ -1571,6 +1831,8 @@ enums:
         description: X, formerly Twitter (https://x.com/).
       bluesky:
         description: Bluesky (https://bsky.app/).
+      mastodon:
+        description: A Mastodon account on any instance.
       website:
         description: A personal website.
 

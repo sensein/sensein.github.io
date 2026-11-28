@@ -258,6 +258,68 @@ class Validator:
             self.err(where, f"{v!r} does not match {d['pattern']}")
 
 
+# ─── consistency ────────────────────────────────────────────────────────────
+# Checks the schema cannot express, so that graphs merged from several
+# sources stay coherent: periods run forwards, a current position has no end,
+# an account URL lives on the service it claims, an ORCID iD has a valid
+# checksum, and no person lists the same account twice.
+
+ACCOUNT_HOSTS = {
+    "github": ("github.com",),
+    "linkedin": ("linkedin.com",),
+    "google_scholar": ("scholar.google.",),
+    "x": ("x.com", "twitter.com"),
+    "bluesky": ("bsky.app",),
+}
+
+
+def orcid_ok(iri: str) -> bool:
+    digits = iri.rsplit(":", 1)[-1].rsplit("/", 1)[-1].replace("-", "")
+    if not re.match(r"^\d{15}[\dX]$", digits):
+        return False
+    total = 0
+    for ch in digits[:-1]:
+        total = (total + int(ch)) * 2
+    check = (12 - total % 11) % 11
+    return digits[-1] == ("X" if check == 10 else str(check))
+
+
+def consistency(merged: dict, origin: dict) -> list[str]:
+    errs = []
+    lab_people = {m["member"] for m in merged.get("memberships", []) if m.get("organization") == "sid:org/sensein"}
+    for pub in merged.get("publications", []):
+        listed = set(pub.get("lab_authors") or [])
+        for a in pub.get("authorships") or []:
+            g = a.get("agent")
+            if g in lab_people and g not in listed:
+                errs.append(f"{origin[pub['id']].name}:{pub['id']}: author {g} is a lab member but not in lab_authors")
+    for coll, items in merged.items():
+        for it in items:
+            where = f"{origin[it['id']].name}:{it['id']}"
+            a, b = it.get("start_date"), it.get("end_date")
+            if a and b:
+                n = min(len(a), len(b))
+                if b[:n] < a[:n]:
+                    errs.append(f"{where}: end_date {b} is before start_date {a}")
+            if coll == "positions" and it.get("is_current") and b:
+                errs.append(f"{where}: a current position cannot have an end_date")
+            if coll == "people":
+                if it.get("orcid") and not orcid_ok(it["orcid"]):
+                    errs.append(f"{where}: ORCID iD {it['orcid']} fails its checksum")
+                seen = set()
+                for acc in it.get("accounts") or []:
+                    hosts = ACCOUNT_HOSTS.get(acc.get("service"))
+                    url = acc.get("url", "")
+                    host = re.sub(r"^https?://", "", url).split("/")[0].lower()
+                    if hosts and not any(h in host for h in hosts):
+                        errs.append(f"{where}: {acc.get('service')} account URL {url} is not on {hosts[0]}")
+                    key = (acc.get("service"), url.rstrip("/").lower())
+                    if key in seen:
+                        errs.append(f"{where}: account {url} is listed twice")
+                    seen.add(key)
+    return errs
+
+
 # ─── provenance ─────────────────────────────────────────────────────────────
 
 
@@ -413,6 +475,7 @@ def main(argv=None):
         for it in items:
             v.node(colls[coll], it, f"{origin[it['id']].name}:{it.get('id')}")
     errors += v.errors
+    errors += consistency(merged, origin)
     if errors:
         for e in errors:
             print("error:", e, file=sys.stderr)

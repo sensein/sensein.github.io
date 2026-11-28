@@ -1355,16 +1355,12 @@ publications:
     author_name: Sangsoo Jin
   - position: 2
     author_name: Juhyeon Lee
-    agent: sid:person/jong-hwan-lee
   - position: 3
-    author_name: Juhyeon Lee
-  - position: 4
     author_name: Satrajit Ghosh
     agent: sid:person/satrajit-s-ghosh
-  - position: 5
-    author_name: Jong‐Hwan Lee
-  - position: 6
-    author_name: Jong‐Hwan Lee
+  - position: 4
+    author_name: Jong-Hwan Lee
+    agent: sid:person/jong-hwan-lee
   venue: bioRxiv (Cold Spring Harbor Laboratory)
   doi: 10.1101/2025.07.17.665306
   url: https://doi.org/10.1101/2025.07.17.665306
@@ -1533,6 +1529,7 @@ publications:
     agent: sid:person/yibei-chen
   - position: 3
     author_name: Trivedi, Puja
+    agent: sid:person/puja-trivedi
   - position: 4
     author_name: Dorota Jarecka
     agent: sid:person/dorota-jarecka
@@ -1557,6 +1554,7 @@ publications:
   - sid:person/yibei-chen
   - sid:person/dorota-jarecka
   - sid:person/satrajit-s-ghosh
+  - sid:person/puja-trivedi
   topics:
   - sid:topic/ml-nlp-knowledge
   - sid:topic/reproducibility-tooling
@@ -2717,6 +2715,7 @@ publications:
   authorships:
   - position: 1
     author_name: Burdinski DCL
+    agent: sid:person/debbie-burdinski
   - position: 2
     author_name: Kodibagkar A
     agent: sid:person/alisha-kodibagkar
@@ -2739,6 +2738,7 @@ publications:
   lab_authors:
   - sid:person/alisha-kodibagkar
   - sid:person/satrajit-s-ghosh
+  - sid:person/debbie-burdinski
   topics:
   - sid:topic/brain-dynamics-naturalistic
   - sid:topic/mental-health-psychiatry
@@ -3692,6 +3692,7 @@ publications:
     author_name: Poldrack RA
   - position: 13
     author_name: Markiewicz C
+    agent: sid:person/christopher-j-markiewicz
   - position: 14
     author_name: Hermes D
   - position: 15
@@ -3725,6 +3726,7 @@ publications:
   pdf_url: https://www.nature.com/articles/s41597-023-02614-0.pdf
   lab_authors:
   - sid:person/satrajit-s-ghosh
+  - sid:person/christopher-j-markiewicz
   topics:
   - sid:topic/open-data-standards
   cited_by_count: 21
@@ -6568,6 +6570,7 @@ publications:
     agent: sid:person/mathias-goncalves
   - position: 3
     author_name: Markiewicz C
+    agent: sid:person/christopher-j-markiewicz
   - position: 4
     author_name: Esteban O
   - position: 5
@@ -6589,6 +6592,7 @@ publications:
   - sid:person/mathias-goncalves
   - sid:person/jakub-kaczmarzyk
   - sid:person/satrajit-s-ghosh
+  - sid:person/christopher-j-markiewicz
   topics:
   - sid:topic/reproducibility-tooling
   cited_by_count: 8
@@ -8863,6 +8867,7 @@ publications:
     author_name: J Gerber A
   - position: 17
     author_name: S Ghosh S
+    agent: sid:person/satrajit-s-ghosh
   - position: 18
     author_name: J Grabowski T
   - position: 19
@@ -8928,6 +8933,8 @@ publications:
   url: https://doi.org/10.1186/s13742-016-0121-x
   pdf_url: >-
     https://academic.oup.com/gigascience/article-pdf/5/1/s13742-016-0121-x/25512147/13742_2016_article_121.pdf
+  lab_authors:
+  - sid:person/satrajit-s-ghosh
   topics:
   - sid:topic/reproducibility-tooling
   - sid:topic/open-data-standards
