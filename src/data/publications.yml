@@ -23,7 +23,8 @@
   sources:
   - pubmed
   - crossref
-  projects: []
+  projects:
+  - bican-knowledgebase
   lab_authors:
   - Nader Nikbakht
   - Satrajit S Ghosh

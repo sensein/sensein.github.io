@@ -112,6 +112,7 @@
   - 10.1371/journal.pbio.3002133    # Hawrylycz et al. 2023, BICAN data ecosystem
   - 10.1016/j.cell.2026.10.031      # BICAN 2026 (Cell), integrated framework for a brain cell atlas
   - 10.1016/j.cell.2026.10.034      # Ecker et al. 2026 (Cell), from the human genome to the brain cell atlas
+  - 10.1523/jneurosci.1199-26.2026  # Gala et al. 2026 (J Neurosci), AI-driven data integration in neuroscience
 
 - slug: bican-um1
   title: BICAN UM1 — Multi-Scale Multi-Omic Human Brain Atlas
