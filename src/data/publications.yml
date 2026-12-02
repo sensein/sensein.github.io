@@ -1,3 +1,38 @@
+- id: 10.1523/jneurosci.1199-26.2026
+  type: journal
+  category: perspective
+  year: 2026
+  title: Transforming Neuroscience Research through AI-Driven Data Integration and Analysis
+  authors:
+  - Rohan Gala
+  - Arnav Solanki
+  - Ning Wang
+  - Nader Nikbakht
+  - Jonathan Warrell
+  - Chenfeng He
+  - Bing-Xing Huo
+  - Satrajit S Ghosh
+  - Hua Xu
+  - Mike Hawrylycz
+  - W. Jim Zheng
+  venue: Journal of Neuroscience
+  doi: 10.1523/JNEUROSCI.1199-26.2026
+  pmid: '43015121'
+  pmcid: PMC13757243
+  url: https://doi.org/10.1523/JNEUROSCI.1199-26.2026
+  sources:
+  - pubmed
+  - crossref
+  projects: []
+  lab_authors:
+  - Nader Nikbakht
+  - Satrajit S Ghosh
+  topics:
+  - ml-nlp-knowledge
+  - open-data-standards
+  abstract: Integrating multimodal data is essential to advance neuroscience as a discipline. Large-scale collaborative efforts, exemplified by the BRAIN Initiative, together with advances in single-cell and spatial omics, multimodal imaging, human genetics, behavioral phenotyping, protein structure prediction, and related technologies, are transforming neuroscience into a data-rich, highly interconnected science. As experimental resources, scientific literature, and collaborative networks continue to expand, integrating discoveries across modalities, species, and levels of biological organization has become the field's central bottleneck. This Perspective argues that artificial intelligence (AI) is becoming essential for overcoming these constraints. Using six evolving approaches we outline strategies to accelerate AI adoption through community building and pilot projects that drive AI transformation at both the organizational and technological levels. Organizational transformation cultivates broad AI awareness and a pro-AI culture while technological transformation improves the efficiency, scalability, and quality of data analysis, allowing researchers to generate insights more rapidly and effectively. Together, these advances position AI as a key driver for advancing neuroscience at scale.
+  abstract_source: pubmed
+  key_findings: Argues that AI is becoming essential to overcome the multimodal data-integration bottleneck in neuroscience, and outlines six evolving approaches, combining organizational change (community building, pilot projects, a pro-AI culture) with technological change (more efficient, scalable, higher-quality data analysis).
 - id: 10.1016/j.cell.2026.10.031
   type: journal
   category: original-research
