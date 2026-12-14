@@ -195,6 +195,16 @@ memberships:
   created: '2026-11-25'
   derived_from:
   - site-yaml-v1
+- id: sid:membership/lucas-young
+  member: sid:person/lucas-young
+  organization: sid:org/sensein
+  membership_status: current
+  role_title: MEng Student, MIT
+  role_category: graduate_student
+  start_date: '2026-09'
+  roster_section: members
+  roster_order: 18
+  created: '2026-12-14'
 - id: sid:membership/manaal-mohammed
   member: sid:person/manaal-mohammed
   organization: sid:org/sensein

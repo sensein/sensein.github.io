@@ -423,6 +423,14 @@ people:
   created: '2026-11-25'
   derived_from:
   - site-yaml-v1
+- id: sid:person/lucas-young
+  name: Lucas Young
+  slug: lucas-young
+  accounts:
+  - service: github
+    account_name: lucasgyoung
+    url: https://github.com/lucasgyoung
+  created: '2026-12-14'
 - id: sid:person/manaal-mohammed
   name: Manaal Mohammed
   slug: manaal-mohammed
