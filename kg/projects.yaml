@@ -134,6 +134,7 @@ projects:
   - DOI:10.1371/journal.pbio.3002133
   - DOI:10.1016/j.cell.2026.10.031
   - DOI:10.1016/j.cell.2026.10.034
+  - DOI:10.1523/jneurosci.1199-26.2026
   created: '2026-05-11'
   derived_from:
   - site-yaml-v1
