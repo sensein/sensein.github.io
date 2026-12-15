@@ -426,10 +426,13 @@ people:
 - id: sid:person/lucas-young
   name: Lucas Young
   slug: lucas-young
+  email: lgyoung@mit.edu
   accounts:
   - service: github
     account_name: lucasgyoung
     url: https://github.com/lucasgyoung
+  education:
+  - statement: Bachelor's degree, MIT
   created: '2026-12-14'
 - id: sid:person/manaal-mohammed
   name: Manaal Mohammed

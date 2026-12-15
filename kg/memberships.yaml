@@ -42,7 +42,7 @@ memberships:
   member: sid:person/rahul-brito
   organization: sid:org/sensein
   membership_status: current
-  role_title: PhD Student
+  role_title: PhD Student, Harvard (defended December 2026)
   role_category: graduate_student
   roster_section: members
   roster_order: 4
@@ -248,7 +248,7 @@ memberships:
   member: sid:person/lucie-bierent
   organization: sid:org/sensein
   membership_status: former
-  role_title: Visiting MSc student
+  role_title: Visiting MSc Student, ETH Zurich
   role_category: visitor
   period_text: 2025 - 2026
   start_date: '2025'
@@ -651,7 +651,7 @@ memberships:
   member: sid:person/claudia-liauw
   organization: sid:org/sensein
   membership_status: former
-  role_title: Visiting Student
+  role_title: Visiting Student, Nanyang Technological University
   role_category: visitor
   period_text: 2022 - 2023
   start_date: '2022'
