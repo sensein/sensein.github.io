@@ -668,12 +668,12 @@
    "version": "2.1.0",
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "was_generated_by": {
-    "id": "sid:build/086aae233da9-20261128T171214Z",
+    "id": "sid:build/1cf4f81e5839-20261215T002524Z",
     "type": [
      "prov:Activity"
     ],
-    "started_at": "2026-11-28T17:12:14+00:00",
-    "commit": "086aae233da9c9963bd55e78c905f9644f85f1cb",
+    "started_at": "2026-12-15T00:25:24+00:00",
+    "commit": "1cf4f81e5839f7da81362e664f028d3b6ea24ace",
     "used": [
      {
       "id": "sid:source/kg/collaborations.yaml",
@@ -711,9 +711,9 @@
        "prov:Entity"
       ],
       "path": "kg/memberships.yaml",
-      "commit": "7bfbca343226b9ef711746539784d9803f91a4f1",
-      "last_changed": "2026-11-25T23:50:30Z",
-      "sha256": "8736b36a2802f0882507fd716f5f5b8b477a6b6238bae9c198289d0ccfe58dfb"
+      "commit": "1cf4f81e5839f7da81362e664f028d3b6ea24ace",
+      "last_changed": "2026-12-14T19:24:56-05:00",
+      "sha256": "4ae646fe72df7075eb5090296014fe990e9e0864c6a1103134c26e7fd68666cf"
      },
      {
       "id": "sid:source/kg/news.yaml",
@@ -751,9 +751,9 @@
        "prov:Entity"
       ],
       "path": "kg/people.yaml",
-      "commit": "20f700a87f357301cb0859ad9deb4d614468f117",
-      "last_changed": "2026-11-28T16:52:23Z",
-      "sha256": "baa27e693c164a65ce02698ba360aef15b086333660bb00a5026f65f384f5476"
+      "commit": "1cf4f81e5839f7da81362e664f028d3b6ea24ace",
+      "last_changed": "2026-12-14T19:24:56-05:00",
+      "sha256": "efc2529c5a61c20ef2d1c5f99861cb1fbc793407e0f1bc09c4e8ee3efb7b3ad5"
      },
      {
       "id": "sid:source/kg/places.yaml",
@@ -4785,6 +4785,33 @@
      "service": "github",
      "account_name": "cheddarchunk",
      "url": "https://github.com/cheddarchunk"
+    }
+   ]
+  },
+  {
+   "id": "sid:person/lucas-young",
+   "type": [
+    "schema:Person",
+    "prov:Agent"
+   ],
+   "created": {
+    "@value": "2026-12-14",
+    "@type": "xsd:date"
+   },
+   "modified": {
+    "@value": "2026-12-15",
+    "@type": "xsd:date"
+   },
+   "name": "Lucas Young",
+   "slug": "lucas-young",
+   "accounts": [
+    {
+     "type": [
+      "foaf:OnlineAccount"
+     ],
+     "service": "github",
+     "account_name": "lucasgyoung",
+     "url": "https://github.com/lucasgyoung"
     }
    ]
   },
@@ -9952,6 +9979,31 @@
    "membership_status": "current",
    "roster_section": "members",
    "roster_order": 17
+  },
+  {
+   "id": "sid:membership/lucas-young",
+   "type": [
+    "org:Membership"
+   ],
+   "created": {
+    "@value": "2026-12-14",
+    "@type": "xsd:date"
+   },
+   "modified": {
+    "@value": "2026-12-15",
+    "@type": "xsd:date"
+   },
+   "member": "sid:person/lucas-young",
+   "organization": "sid:org/sensein",
+   "role_title": "MEng Student, MIT",
+   "role_category": "graduate_student",
+   "membership_status": "current",
+   "start_date": {
+    "@value": "2026-09",
+    "@type": "xsd:gYearMonth"
+   },
+   "roster_section": "members",
+   "roster_order": 18
   },
   {
    "id": "sid:membership/manaal-mohammed",
